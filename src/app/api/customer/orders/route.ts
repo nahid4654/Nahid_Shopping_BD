@@ -1,21 +1,43 @@
+import { prisma } from "@/lib/prisma";
 import { NextResponse } from "next/server";
 import { getCurrentCustomer } from "@/lib/customer-auth";
 
-export async function GET() {
+export async function GET(req: Request) {
   const customer = await getCurrentCustomer();
   if (!customer) {
     return NextResponse.json({ error: "অনুগ্রহ করে আগে লগইন করুন" }, { status: 401 });
   }
 
-  // IDOR protection: arbitrary ?phone= lookup is strictly disabled until
-  // Order records are linked to a verified customerEmail column via schema migration.
-  // Customers can safely track individual orders via POST /api/orders/track
-  // (requires orderNo + last 4 phone digits + rate limiting).
-  return NextResponse.json({
-    orders: [],
-    email: customer.email,
-    lookupDisabled: true,
-    message:
-      "নিরাপত্তার জন্য ফোন নম্বর দিয়ে সরাসরি অর্ডার খোঁজা বন্ধ রাখা হয়েছে। অর্ডার ট্র্যাক করতে /track পেজে অর্ডার নম্বর ও ফোনের শেষ ৪ ডিজিট দিন।",
+  const { searchParams } = new URL(req.url);
+  const phone = searchParams.get("phone")?.replace(/\D/g, "").slice(-11);
+
+  if (!phone || phone.length < 10) {
+    return NextResponse.json({ orders: [], needsPhone: true });
+  }
+
+  const orders = await prisma.order.findMany({
+    where: {
+      deletedAt: null,
+      phone: { endsWith: phone.slice(-10) },
+    },
+    select: {
+      id: true,
+      orderNo: true,
+      status: true,
+      totalAmount: true,
+      deliveryCharge: true,
+      advancePaid: true,
+      codDue: true,
+      courierName: true,
+      trackingCode: true,
+      createdAt: true,
+      items: {
+        select: { id: true, name: true, qty: true, unitPrice: true },
+      },
+    },
+    orderBy: { createdAt: "desc" },
+    take: 30,
   });
+
+  return NextResponse.json({ orders });
 }

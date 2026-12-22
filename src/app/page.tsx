@@ -37,6 +37,7 @@ export default async function HomePage() {
           rating: true,
           body: true,
           reply: true,
+          photos: true,
           createdAt: true,
           product: { select: { name: true } },
         },

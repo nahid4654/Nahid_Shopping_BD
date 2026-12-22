@@ -38,6 +38,7 @@ const TOP_CATEGORIES = [
 const PRICE_CHIPS = [
   { key: "all", label: "সব দাম" },
   { key: "u300", label: "Under ৳300" },
+  { key: "u500", label: "Under ৳500" },
   { key: "300_700", label: "৳300–700" },
   { key: "700_1500", label: "৳700–1500" },
   { key: "1500p", label: "৳1500+" },
@@ -247,6 +248,7 @@ export default function StorefrontApp({
       }
     }
     if (priceChip === "u300") list = list.filter((p) => p.price < 300);
+    if (priceChip === "u500") list = list.filter((p) => p.price < 500);
     if (priceChip === "300_700") list = list.filter((p) => p.price >= 300 && p.price <= 700);
     if (priceChip === "700_1500") list = list.filter((p) => p.price > 700 && p.price <= 1500);
     if (priceChip === "1500p") list = list.filter((p) => p.price > 1500);
@@ -439,7 +441,7 @@ export default function StorefrontApp({
             {[
               { label: "Best Sellers", action: () => { setActiveCat("all"); setPriceChip("all"); scrollToProducts(); } },
               { label: "New Arrivals", action: () => { setActiveCat("all"); setSortBy("featured"); scrollToProducts(); } },
-              { label: "Under ৳500", action: () => { setActiveCat("all"); setPriceChip("u300"); scrollToProducts(); } },
+              { label: "Under ৳500", action: () => { setActiveCat("all"); setPriceChip("u500"); scrollToProducts(); } },
             ].map((s) => (
               <button
                 key={s.label}

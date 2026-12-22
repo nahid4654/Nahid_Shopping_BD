@@ -1,0 +1,5049 @@
+[
+  {
+    "sku": "MSP-02",
+    "slug": "mustard-seed-baby-head-shaping-pillow-msp-02",
+    "name": "Mustard Seed Baby Head Shaping Pillow",
+    "shortDesc": "Mustard Seed Baby Head Shaping Pillow — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "pillow",
+      "balis",
+      "baby",
+      "bacca",
+      "mustard",
+      "sample"
+    ],
+    "price": 750,
+    "compareAtPrice": 1150,
+    "costPrice": 520,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BNT-09",
+    "slug": "electric-baby-nail-trimmer-kit-bnt-09",
+    "name": "Electric Baby Nail Trimmer Kit",
+    "shortDesc": "Electric Baby Nail Trimmer Kit — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "baby",
+      "bacca",
+      "nail",
+      "trimmer",
+      "care",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 360,
+    "weightGrams": 450,
+    "stock": 4,
+    "lowStockAlert": 5,
+    "soldLast30Days": 32,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-003",
+    "slug": "silicone-baby-finger-toothbrush-2-pcs-bc-003",
+    "name": "Silicone Baby Finger Toothbrush (2 Pcs)",
+    "shortDesc": "Silicone Baby Finger Toothbrush (2 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "baby",
+      "brush",
+      "teeth",
+      "silicone",
+      "sample"
+    ],
+    "price": 190,
+    "compareAtPrice": 290,
+    "costPrice": 95,
+    "weightGrams": 450,
+    "stock": 45,
+    "lowStockAlert": 5,
+    "soldLast30Days": 38,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-004",
+    "slug": "soft-cotton-baby-washcloth-set-6-pcs-bc-004",
+    "name": "Soft Cotton Baby Washcloth Set (6 Pcs)",
+    "shortDesc": "Soft Cotton Baby Washcloth Set (6 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "baby",
+      "towel",
+      "cotton",
+      "washcloth",
+      "sample"
+    ],
+    "price": 350,
+    "compareAtPrice": 520,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-005",
+    "slug": "digital-forehead-baby-thermometer-bc-005",
+    "name": "Digital Forehead Baby Thermometer",
+    "shortDesc": "Digital Forehead Baby Thermometer — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "thermometer",
+      "fever",
+      "jor",
+      "baby",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1350,
+    "costPrice": 560,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-006",
+    "slug": "baby-nasal-aspirator-cleaner-soft-tip-bc-006",
+    "name": "Baby Nasal Aspirator Cleaner (Soft Tip)",
+    "shortDesc": "Baby Nasal Aspirator Cleaner (Soft Tip) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "nose",
+      "nak",
+      "baby",
+      "cleaner",
+      "sample"
+    ],
+    "price": 280,
+    "compareAtPrice": 420,
+    "costPrice": 145,
+    "weightGrams": 450,
+    "stock": 25,
+    "lowStockAlert": 5,
+    "soldLast30Days": 29,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-007",
+    "slug": "hooded-flannel-baby-bath-towel-bc-007",
+    "name": "Hooded Flannel Baby Bath Towel",
+    "shortDesc": "Hooded Flannel Baby Bath Towel — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "towel",
+      "gamcha",
+      "bath",
+      "baby",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 990,
+    "costPrice": 440,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-008",
+    "slug": "waterproof-baby-urine-mat-medium-bc-008",
+    "name": "Waterproof Baby Urine Mat (Medium)",
+    "shortDesc": "Waterproof Baby Urine Mat (Medium) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "mat",
+      "sheet",
+      "urine",
+      "baby",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 230,
+    "weightGrams": 450,
+    "stock": 35,
+    "lowStockAlert": 5,
+    "soldLast30Days": 34,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-009",
+    "slug": "waterproof-baby-urine-mat-large-bc-009",
+    "name": "Waterproof Baby Urine Mat (Large)",
+    "shortDesc": "Waterproof Baby Urine Mat (Large) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "mat",
+      "sheet",
+      "urine",
+      "large",
+      "baby",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 790,
+    "costPrice": 330,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 27,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-010",
+    "slug": "baby-cotton-swabs-safety-pack-200-pcs-bc-010",
+    "name": "Baby Cotton Swabs Safety Pack (200 Pcs)",
+    "shortDesc": "Baby Cotton Swabs Safety Pack (200 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "cotton",
+      "bud",
+      "ear",
+      "baby",
+      "sample"
+    ],
+    "price": 180,
+    "compareAtPrice": 260,
+    "costPrice": 90,
+    "weightGrams": 450,
+    "stock": 50,
+    "lowStockAlert": 5,
+    "soldLast30Days": 41,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-011",
+    "slug": "baby-silicone-teething-toy-fruit-shape-bc-011",
+    "name": "Baby Silicone Teething Toy (Fruit Shape)",
+    "shortDesc": "Baby Silicone Teething Toy (Fruit Shape) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "teether",
+      "toy",
+      "khelna",
+      "baby",
+      "sample"
+    ],
+    "price": 290,
+    "compareAtPrice": 450,
+    "costPrice": 155,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-012",
+    "slug": "baby-anti-scratch-cotton-mittens-3-pairs-bc-012",
+    "name": "Baby Anti-Scratch Cotton Mittens (3 Pairs)",
+    "shortDesc": "Baby Anti-Scratch Cotton Mittens (3 Pairs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "mittens",
+      "gloves",
+      "hat",
+      "baby",
+      "sample"
+    ],
+    "price": 240,
+    "compareAtPrice": 360,
+    "costPrice": 130,
+    "weightGrams": 450,
+    "stock": 40,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-013",
+    "slug": "soft-bristle-baby-hair-brush-comb-set-bc-013",
+    "name": "Soft Bristle Baby Hair Brush & Comb Set",
+    "shortDesc": "Soft Bristle Baby Hair Brush & Comb Set — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "comb",
+      "chiruni",
+      "hair",
+      "baby",
+      "sample"
+    ],
+    "price": 320,
+    "compareAtPrice": 490,
+    "costPrice": 185,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-014",
+    "slug": "disposable-baby-diaper-bags-6-rolls-bc-014",
+    "name": "Disposable Baby Diaper Bags (6 Rolls)",
+    "shortDesc": "Disposable Baby Diaper Bags (6 Rolls) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "diaper",
+      "bag",
+      "poly",
+      "baby",
+      "sample"
+    ],
+    "price": 260,
+    "compareAtPrice": 390,
+    "costPrice": 140,
+    "weightGrams": 450,
+    "stock": 38,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-015",
+    "slug": "baby-safety-ear-muffs-noise-cancelling-bc-015",
+    "name": "Baby Safety Ear Muffs Noise Cancelling",
+    "shortDesc": "Baby Safety Ear Muffs Noise Cancelling — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "ear",
+      "kan",
+      "muff",
+      "baby",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1200,
+    "costPrice": 490,
+    "weightGrams": 450,
+    "stock": 11,
+    "lowStockAlert": 5,
+    "soldLast30Days": 9,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-016",
+    "slug": "organic-baby-massage-oil-bottle-150ml-bc-016",
+    "name": "Organic Baby Massage Oil Bottle 150ml",
+    "shortDesc": "Organic Baby Massage Oil Bottle 150ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "oil",
+      "tel",
+      "massage",
+      "baby",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 620,
+    "costPrice": 260,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-017",
+    "slug": "baby-corner-safety-guards-8-pcs-bc-017",
+    "name": "Baby Corner Safety Guards (8 Pcs)",
+    "shortDesc": "Baby Corner Safety Guards (8 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "safety",
+      "corner",
+      "guard",
+      "baby",
+      "sample"
+    ],
+    "price": 250,
+    "compareAtPrice": 380,
+    "costPrice": 120,
+    "weightGrams": 450,
+    "stock": 33,
+    "lowStockAlert": 5,
+    "soldLast30Days": 25,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-018",
+    "slug": "baby-cabinet-drawer-safety-locks-6-pcs-bc-018",
+    "name": "Baby Cabinet Drawer Safety Locks (6 Pcs)",
+    "shortDesc": "Baby Cabinet Drawer Safety Locks (6 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "lock",
+      "safety",
+      "drawer",
+      "baby",
+      "sample"
+    ],
+    "price": 290,
+    "compareAtPrice": 420,
+    "costPrice": 150,
+    "weightGrams": 450,
+    "stock": 29,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-019",
+    "slug": "foldable-baby-bath-support-cushion-bc-019",
+    "name": "Foldable Baby Bath Support Cushion",
+    "shortDesc": "Foldable Baby Bath Support Cushion — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "bath",
+      "cushion",
+      "baby",
+      "tub",
+      "sample"
+    ],
+    "price": 850,
+    "compareAtPrice": 1290,
+    "costPrice": 540,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BC-020",
+    "slug": "baby-feeding-silicone-bib-with-pocket-bc-020",
+    "name": "Baby Feeding Silicone Bib with Pocket",
+    "shortDesc": "Baby Feeding Silicone Bib with Pocket — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-care",
+    "tags": [
+      "bib",
+      "feeding",
+      "silicone",
+      "baby",
+      "sample"
+    ],
+    "price": 340,
+    "compareAtPrice": 490,
+    "costPrice": 195,
+    "weightGrams": 450,
+    "stock": 27,
+    "lowStockAlert": 5,
+    "soldLast30Days": 30,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "BG-001",
+    "slug": "ergonomic-baby-carrier-sling-0-36-months-bg-001",
+    "name": "Ergonomic Baby Carrier Sling (0–36 Months)",
+    "shortDesc": "Ergonomic Baby Carrier Sling (0–36 Months) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "carrier",
+      "sling",
+      "bacca",
+      "gear",
+      "sample"
+    ],
+    "price": 1650,
+    "compareAtPrice": 2400,
+    "costPrice": 1080,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-002",
+    "slug": "foldable-baby-mosquito-net-with-zipper-bg-002",
+    "name": "Foldable Baby Mosquito Net with Zipper",
+    "shortDesc": "Foldable Baby Mosquito Net with Zipper — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "mosquito",
+      "net",
+      "moshari",
+      "baby",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 33,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-003",
+    "slug": "portable-baby-diaper-changing-mat-bg-003",
+    "name": "Portable Baby Diaper Changing Mat",
+    "shortDesc": "Portable Baby Diaper Changing Mat — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "changing",
+      "mat",
+      "diaper",
+      "baby",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 360,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-004",
+    "slug": "baby-stroller-rain-dust-cover-bg-004",
+    "name": "Baby Stroller Rain & Dust Cover",
+    "shortDesc": "Baby Stroller Rain & Dust Cover — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "stroller",
+      "cover",
+      "rain",
+      "baby",
+      "sample"
+    ],
+    "price": 480,
+    "compareAtPrice": 720,
+    "costPrice": 280,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-005",
+    "slug": "multi-pocket-baby-diaper-backpack-bag-bg-005",
+    "name": "Multi-Pocket Baby Diaper Backpack Bag",
+    "shortDesc": "Multi-Pocket Baby Diaper Backpack Bag — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "bag",
+      "backpack",
+      "diaper",
+      "baby",
+      "sample"
+    ],
+    "price": 1590,
+    "compareAtPrice": 2350,
+    "costPrice": 990,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-006",
+    "slug": "adjustable-baby-safety-walking-harness-bg-006",
+    "name": "Adjustable Baby Safety Walking Harness",
+    "shortDesc": "Adjustable Baby Safety Walking Harness — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "harness",
+      "walk",
+      "belt",
+      "baby",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 820,
+    "costPrice": 320,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-007",
+    "slug": "baby-car-seat-head-support-strap-bg-007",
+    "name": "Baby Car Seat Head Support Strap",
+    "shortDesc": "Baby Car Seat Head Support Strap — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "car",
+      "head",
+      "support",
+      "baby",
+      "sample"
+    ],
+    "price": 320,
+    "compareAtPrice": 490,
+    "costPrice": 175,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-008",
+    "slug": "pop-up-portable-baby-play-tent-bg-008",
+    "name": "Pop-Up Portable Baby Play Tent",
+    "shortDesc": "Pop-Up Portable Baby Play Tent — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "tent",
+      "play",
+      "khelna",
+      "baby",
+      "sample"
+    ],
+    "price": 1290,
+    "compareAtPrice": 1890,
+    "costPrice": 820,
+    "weightGrams": 450,
+    "stock": 9,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-009",
+    "slug": "soft-baby-knee-pads-crawling-2-pairs-bg-009",
+    "name": "Soft Baby Knee Pads Crawling (2 Pairs)",
+    "shortDesc": "Soft Baby Knee Pads Crawling (2 Pairs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "knee",
+      "pad",
+      "crawl",
+      "baby",
+      "sample"
+    ],
+    "price": 220,
+    "compareAtPrice": 340,
+    "costPrice": 115,
+    "weightGrams": 450,
+    "stock": 42,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-010",
+    "slug": "insulated-baby-milk-bottle-warmer-bag-bg-010",
+    "name": "Insulated Baby Milk Bottle Warmer Bag",
+    "shortDesc": "Insulated Baby Milk Bottle Warmer Bag — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "bottle",
+      "warmer",
+      "milk",
+      "dudh",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 750,
+    "costPrice": 290,
+    "weightGrams": 450,
+    "stock": 21,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-011",
+    "slug": "baby-stroller-universal-cup-phone-holder-bg-011",
+    "name": "Baby Stroller Universal Cup & Phone Holder",
+    "shortDesc": "Baby Stroller Universal Cup & Phone Holder — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "stroller",
+      "holder",
+      "phone",
+      "cup",
+      "sample"
+    ],
+    "price": 350,
+    "compareAtPrice": 520,
+    "costPrice": 195,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-012",
+    "slug": "foldable-travel-baby-high-chair-strap-bg-012",
+    "name": "Foldable Travel Baby High Chair Strap",
+    "shortDesc": "Foldable Travel Baby High Chair Strap — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "chair",
+      "strap",
+      "travel",
+      "baby",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 980,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 10,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-013",
+    "slug": "baby-anti-lost-wrist-link-strap-1-5m-bg-013",
+    "name": "Baby Anti-Lost Wrist Link Strap (1.5m)",
+    "shortDesc": "Baby Anti-Lost Wrist Link Strap (1.5m) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "wrist",
+      "strap",
+      "safety",
+      "baby",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 580,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-014",
+    "slug": "double-layer-baby-crib-organizer-caddy-bg-014",
+    "name": "Double Layer Baby Crib Organizer Caddy",
+    "shortDesc": "Double Layer Baby Crib Organizer Caddy — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "organizer",
+      "caddy",
+      "crib",
+      "baby",
+      "sample"
+    ],
+    "price": 780,
+    "compareAtPrice": 1150,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-015",
+    "slug": "compact-baby-bottle-drying-rack-tree-bg-015",
+    "name": "Compact Baby Bottle Drying Rack (Tree)",
+    "shortDesc": "Compact Baby Bottle Drying Rack (Tree) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "bottle",
+      "rack",
+      "dry",
+      "baby",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 350,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-016",
+    "slug": "baby-travel-milk-powder-dispenser-4-layer-bg-016",
+    "name": "Baby Travel Milk Powder Dispenser 4-Layer",
+    "shortDesc": "Baby Travel Milk Powder Dispenser 4-Layer — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "milk",
+      "powder",
+      "box",
+      "baby",
+      "sample"
+    ],
+    "price": 340,
+    "compareAtPrice": 490,
+    "costPrice": 185,
+    "weightGrams": 450,
+    "stock": 32,
+    "lowStockAlert": 5,
+    "soldLast30Days": 25,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-017",
+    "slug": "soft-plush-baby-stroller-hanging-rattle-bg-017",
+    "name": "Soft Plush Baby Stroller Hanging Rattle",
+    "shortDesc": "Soft Plush Baby Stroller Hanging Rattle — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "rattle",
+      "toy",
+      "stroller",
+      "baby",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 215,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-018",
+    "slug": "baby-potty-training-seat-with-handles-bg-018",
+    "name": "Baby Potty Training Seat with Handles",
+    "shortDesc": "Baby Potty Training Seat with Handles — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "potty",
+      "seat",
+      "toilet",
+      "baby",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 17,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-019",
+    "slug": "foldable-baby-step-stool-non-slip-bg-019",
+    "name": "Foldable Baby Step Stool (Non-Slip)",
+    "shortDesc": "Foldable Baby Step Stool (Non-Slip) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "stool",
+      "step",
+      "baby",
+      "bath",
+      "sample"
+    ],
+    "price": 580,
+    "compareAtPrice": 850,
+    "costPrice": 350,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "BG-020",
+    "slug": "universal-baby-car-sunshade-curtains-2-pcs-bg-020",
+    "name": "Universal Baby Car Sunshade Curtains (2 Pcs)",
+    "shortDesc": "Universal Baby Car Sunshade Curtains (2 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "baby-gear",
+    "tags": [
+      "sunshade",
+      "car",
+      "curtain",
+      "baby",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 650,
+    "costPrice": 240,
+    "weightGrams": 450,
+    "stock": 27,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-trimmer.jpg"
+    ]
+  },
+  {
+    "sku": "MM-001",
+    "slug": "u-shape-full-body-pregnancy-support-pillow-mm-001",
+    "name": "U-Shape Full Body Pregnancy Support Pillow",
+    "shortDesc": "U-Shape Full Body Pregnancy Support Pillow — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "pillow",
+      "balis",
+      "mom",
+      "pregnancy",
+      "sample"
+    ],
+    "price": 1890,
+    "compareAtPrice": 2750,
+    "costPrice": 1220,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-002",
+    "slug": "postpartum-belly-recovery-support-belt-mm-002",
+    "name": "Postpartum Belly Recovery Support Belt",
+    "shortDesc": "Postpartum Belly Recovery Support Belt — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "belt",
+      "belly",
+      "postpartum",
+      "mom",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1350,
+    "costPrice": 540,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 23,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-003",
+    "slug": "electric-double-breast-pump-usb-mm-003",
+    "name": "Electric Double Breast Pump (USB)",
+    "shortDesc": "Electric Double Breast Pump (USB) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "pump",
+      "breast",
+      "milk",
+      "mom",
+      "sample"
+    ],
+    "price": 2150,
+    "compareAtPrice": 3200,
+    "costPrice": 1420,
+    "weightGrams": 450,
+    "stock": 8,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-004",
+    "slug": "manual-silicone-breast-milk-collector-mm-004",
+    "name": "Manual Silicone Breast Milk Collector",
+    "shortDesc": "Manual Silicone Breast Milk Collector — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "milk",
+      "collector",
+      "silicone",
+      "mom",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 25,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-005",
+    "slug": "breathable-cotton-maternity-nursing-cover-mm-005",
+    "name": "Breathable Cotton Maternity Nursing Cover",
+    "shortDesc": "Breathable Cotton Maternity Nursing Cover — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "nursing",
+      "cover",
+      "apron",
+      "mom",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 820,
+    "costPrice": 330,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-006",
+    "slug": "disposable-nursing-breast-pads-60-pcs-mm-006",
+    "name": "Disposable Nursing Breast Pads (60 Pcs)",
+    "shortDesc": "Disposable Nursing Breast Pads (60 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "pads",
+      "nursing",
+      "breast",
+      "mom",
+      "sample"
+    ],
+    "price": 450,
+    "compareAtPrice": 680,
+    "costPrice": 270,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 27,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-007",
+    "slug": "adjustable-maternity-support-waist-band-mm-007",
+    "name": "Adjustable Maternity Support Waist Band",
+    "shortDesc": "Adjustable Maternity Support Waist Band — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "waist",
+      "belt",
+      "maternity",
+      "mom",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-008",
+    "slug": "breast-milk-storage-bags-30-pcs-pre-sterilized-mm-008",
+    "name": "Breast Milk Storage Bags (30 Pcs Pre-Sterilized)",
+    "shortDesc": "Breast Milk Storage Bags (30 Pcs Pre-Sterilized) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "milk",
+      "bag",
+      "storage",
+      "mom",
+      "sample"
+    ],
+    "price": 380,
+    "compareAtPrice": 550,
+    "costPrice": 215,
+    "weightGrams": 450,
+    "stock": 34,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-009",
+    "slug": "soft-feeding-nursing-pillow-c-shape-mm-009",
+    "name": "Soft Feeding Nursing Pillow (C-Shape)",
+    "shortDesc": "Soft Feeding Nursing Pillow (C-Shape) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "pillow",
+      "feeding",
+      "balis",
+      "mom",
+      "sample"
+    ],
+    "price": 990,
+    "compareAtPrice": 1490,
+    "costPrice": 620,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-010",
+    "slug": "hospital-bag-organizer-set-6-pcs-mm-010",
+    "name": "Hospital Bag Organizer Set (6 Pcs)",
+    "shortDesc": "Hospital Bag Organizer Set (6 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "bag",
+      "organizer",
+      "hospital",
+      "mom",
+      "sample"
+    ],
+    "price": 750,
+    "compareAtPrice": 1100,
+    "costPrice": 460,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-011",
+    "slug": "hot-cold-gel-nursing-relief-pack-2-pcs-mm-011",
+    "name": "Hot & Cold Gel Nursing Relief Pack (2 Pcs)",
+    "shortDesc": "Hot & Cold Gel Nursing Relief Pack (2 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "gel",
+      "pack",
+      "hot",
+      "cold",
+      "mom",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 720,
+    "costPrice": 280,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-012",
+    "slug": "stainless-insulated-flask-for-warm-water-500ml-mm-012",
+    "name": "Stainless Insulated Flask for Warm Water 500ml",
+    "shortDesc": "Stainless Insulated Flask for Warm Water 500ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "flask",
+      "bottle",
+      "water",
+      "mom",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 360,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-013",
+    "slug": "soft-cotton-maternity-sleep-socks-3-pairs-mm-013",
+    "name": "Soft Cotton Maternity Sleep Socks (3 Pairs)",
+    "shortDesc": "Soft Cotton Maternity Sleep Socks (3 Pairs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "socks",
+      "moja",
+      "cotton",
+      "mom",
+      "sample"
+    ],
+    "price": 290,
+    "compareAtPrice": 450,
+    "costPrice": 155,
+    "weightGrams": 450,
+    "stock": 35,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-014",
+    "slug": "maternity-stretch-mark-care-cream-100ml-mm-014",
+    "name": "Maternity Stretch Mark Care Cream 100ml",
+    "shortDesc": "Maternity Stretch Mark Care Cream 100ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "cream",
+      "skin",
+      "care",
+      "mom",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 410,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-015",
+    "slug": "seamless-maternity-extension-waist-clips-3-pcs-mm-015",
+    "name": "Seamless Maternity Extension Waist Clips (3 Pcs)",
+    "shortDesc": "Seamless Maternity Extension Waist Clips (3 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "clip",
+      "waist",
+      "maternity",
+      "mom",
+      "sample"
+    ],
+    "price": 220,
+    "compareAtPrice": 340,
+    "costPrice": 110,
+    "weightGrams": 450,
+    "stock": 40,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "D",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-016",
+    "slug": "perineal-peri-bottle-postpartum-sprayer-mm-016",
+    "name": "Perineal Peri Bottle Postpartum Sprayer",
+    "shortDesc": "Perineal Peri Bottle Postpartum Sprayer — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "bottle",
+      "sprayer",
+      "postpartum",
+      "mom",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 620,
+    "costPrice": 240,
+    "weightGrams": 450,
+    "stock": 21,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-017",
+    "slug": "compact-cosmetic-medicine-organizer-pouch-mm-017",
+    "name": "Compact Cosmetic & Medicine Organizer Pouch",
+    "shortDesc": "Compact Cosmetic & Medicine Organizer Pouch — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "pouch",
+      "bag",
+      "medicine",
+      "mom",
+      "sample"
+    ],
+    "price": 480,
+    "compareAtPrice": 720,
+    "costPrice": 275,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-018",
+    "slug": "weighted-warm-eye-sleep-mask-cotton-mm-018",
+    "name": "Weighted Warm Eye Sleep Mask (Cotton)",
+    "shortDesc": "Weighted Warm Eye Sleep Mask (Cotton) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "eye",
+      "mask",
+      "sleep",
+      "mom",
+      "sample"
+    ],
+    "price": 350,
+    "compareAtPrice": 520,
+    "costPrice": 190,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-019",
+    "slug": "soft-lumbar-back-cushion-for-feeding-mm-019",
+    "name": "Soft Lumbar Back Cushion for Feeding",
+    "shortDesc": "Soft Lumbar Back Cushion for Feeding — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "cushion",
+      "back",
+      "chair",
+      "mom",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1190,
+    "costPrice": 490,
+    "weightGrams": 450,
+    "stock": 13,
+    "lowStockAlert": 5,
+    "soldLast30Days": 10,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "MM-020",
+    "slug": "multi-purpose-maternity-tote-bag-waterproof-mm-020",
+    "name": "Multi-Purpose Maternity Tote Bag (Waterproof)",
+    "shortDesc": "Multi-Purpose Maternity Tote Bag (Waterproof) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "mom-maternity",
+    "tags": [
+      "tote",
+      "bag",
+      "waterproof",
+      "mom",
+      "sample"
+    ],
+    "price": 1190,
+    "compareAtPrice": 1750,
+    "costPrice": 740,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-pillow.jpg"
+    ]
+  },
+  {
+    "sku": "WC-333",
+    "slug": "5-vintage-alarm-o-clock-wooden-edition-wc-333-wc-333",
+    "name": "5\" Vintage Alarm O'Clock Wooden Edition (WC-333)",
+    "shortDesc": "5\" Vintage Alarm O'Clock Wooden Edition (WC-333) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "clock",
+      "ghori",
+      "vintage",
+      "lifestyle",
+      "sample"
+    ],
+    "price": 1090,
+    "compareAtPrice": 1600,
+    "costPrice": 710,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "D",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-002",
+    "slug": "minimalist-pu-leather-card-holder-wallet-ls-002",
+    "name": "Minimalist PU Leather Card Holder Wallet",
+    "shortDesc": "Minimalist PU Leather Card Holder Wallet — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "wallet",
+      "purse",
+      "card",
+      "leather",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 35,
+    "lowStockAlert": 5,
+    "soldLast30Days": 28,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-003",
+    "slug": "insulated-double-wall-travel-coffee-mug-380ml-ls-003",
+    "name": "Insulated Double-Wall Travel Coffee Mug 380ml",
+    "shortDesc": "Insulated Double-Wall Travel Coffee Mug 380ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "mug",
+      "coffee",
+      "flask",
+      "travel",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-004",
+    "slug": "foldable-windproof-compact-umbrella-ls-004",
+    "name": "Foldable Windproof Compact Umbrella",
+    "shortDesc": "Foldable Windproof Compact Umbrella — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "umbrella",
+      "chata",
+      "rain",
+      "foldable",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 750,
+    "costPrice": 290,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 25,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-005",
+    "slug": "portable-shoe-cleaning-foam-kit-ls-005",
+    "name": "Portable Shoe Cleaning Foam Kit",
+    "shortDesc": "Portable Shoe Cleaning Foam Kit — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "shoe",
+      "juta",
+      "clean",
+      "lifestyle",
+      "sample"
+    ],
+    "price": 350,
+    "compareAtPrice": 520,
+    "costPrice": 195,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-006",
+    "slug": "anti-theft-crossbody-sling-bag-usb-port-ls-006",
+    "name": "Anti-Theft Crossbody Sling Bag (USB Port)",
+    "shortDesc": "Anti-Theft Crossbody Sling Bag (USB Port) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "bag",
+      "sling",
+      "crossbody",
+      "usb",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1350,
+    "costPrice": 540,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-007",
+    "slug": "ceramic-scented-diffuser-gift-set-ls-007",
+    "name": "Ceramic Scented Diffuser Gift Set",
+    "shortDesc": "Ceramic Scented Diffuser Gift Set — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "gift",
+      "diffuser",
+      "scent",
+      "lifestyle",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1190,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-008",
+    "slug": "hard-shell-eyeglass-storage-case-ls-008",
+    "name": "Hard Shell Eyeglass Storage Case",
+    "shortDesc": "Hard Shell Eyeglass Storage Case — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "glass",
+      "choshma",
+      "case",
+      "box",
+      "sample"
+    ],
+    "price": 240,
+    "compareAtPrice": 360,
+    "costPrice": 120,
+    "weightGrams": 450,
+    "stock": 42,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-009",
+    "slug": "vacuum-sealed-travel-laundry-bag-large-ls-009",
+    "name": "Vacuum Sealed Travel Laundry Bag (Large)",
+    "shortDesc": "Vacuum Sealed Travel Laundry Bag (Large) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "bag",
+      "laundry",
+      "travel",
+      "lifestyle",
+      "sample"
+    ],
+    "price": 320,
+    "compareAtPrice": 480,
+    "costPrice": 175,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-010",
+    "slug": "electric-lint-remover-fabric-shaver-ls-010",
+    "name": "Electric Lint Remover Fabric Shaver",
+    "shortDesc": "Electric Lint Remover Fabric Shaver — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "lint",
+      "remover",
+      "kapor",
+      "cleaner",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 350,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-011",
+    "slug": "microfiber-quick-dry-gym-sports-towel-ls-011",
+    "name": "Microfiber Quick-Dry Gym Sports Towel",
+    "shortDesc": "Microfiber Quick-Dry Gym Sports Towel — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "towel",
+      "gym",
+      "sports",
+      "gamcha",
+      "sample"
+    ],
+    "price": 380,
+    "compareAtPrice": 550,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 32,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-012",
+    "slug": "foldable-silicone-travel-water-bottle-550ml-ls-012",
+    "name": "Foldable Silicone Travel Water Bottle 550ml",
+    "shortDesc": "Foldable Silicone Travel Water Bottle 550ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "bottle",
+      "water",
+      "travel",
+      "silicone",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 720,
+    "costPrice": 280,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-013",
+    "slug": "car-leather-tissue-box-holder-visor-ls-013",
+    "name": "Car Leather Tissue Box Holder (Visor)",
+    "shortDesc": "Car Leather Tissue Box Holder (Visor) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "tissue",
+      "box",
+      "car",
+      "leather",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 620,
+    "costPrice": 235,
+    "weightGrams": 450,
+    "stock": 25,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-014",
+    "slug": "stainless-manicure-grooming-kit-12-pcs-ls-014",
+    "name": "Stainless Manicure Grooming Kit (12 Pcs)",
+    "shortDesc": "Stainless Manicure Grooming Kit (12 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "nail",
+      "kit",
+      "grooming",
+      "gift",
+      "sample"
+    ],
+    "price": 450,
+    "compareAtPrice": 680,
+    "costPrice": 260,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-015",
+    "slug": "memory-foam-u-shape-travel-neck-pillow-ls-015",
+    "name": "Memory Foam U-Shape Travel Neck Pillow",
+    "shortDesc": "Memory Foam U-Shape Travel Neck Pillow — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "pillow",
+      "balis",
+      "neck",
+      "travel",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 980,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-016",
+    "slug": "wooden-desk-pen-phone-stand-organizer-ls-016",
+    "name": "Wooden Desk Pen & Phone Stand Organizer",
+    "shortDesc": "Wooden Desk Pen & Phone Stand Organizer — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "desk",
+      "stand",
+      "wood",
+      "office",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 820,
+    "costPrice": 320,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-017",
+    "slug": "smart-digital-luggage-weighing-scale-50kg-ls-017",
+    "name": "Smart Digital Luggage Weighing Scale 50kg",
+    "shortDesc": "Smart Digital Luggage Weighing Scale 50kg — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "scale",
+      "weight",
+      "luggage",
+      "travel",
+      "sample"
+    ],
+    "price": 480,
+    "compareAtPrice": 720,
+    "costPrice": 275,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-018",
+    "slug": "adjustable-keychain-leather-car-key-cover-ls-018",
+    "name": "Adjustable Keychain Leather Car Key Cover",
+    "shortDesc": "Adjustable Keychain Leather Car Key Cover — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "key",
+      "chabi",
+      "cover",
+      "leather",
+      "sample"
+    ],
+    "price": 290,
+    "compareAtPrice": 450,
+    "costPrice": 150,
+    "weightGrams": 450,
+    "stock": 38,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-019",
+    "slug": "foldable-shopping-tote-bag-ripstop-ls-019",
+    "name": "Foldable Shopping Tote Bag (Ripstop)",
+    "shortDesc": "Foldable Shopping Tote Bag (Ripstop) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "bag",
+      "shopping",
+      "foldable",
+      "tote",
+      "sample"
+    ],
+    "price": 220,
+    "compareAtPrice": 340,
+    "costPrice": 110,
+    "weightGrams": 450,
+    "stock": 45,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "LS-020",
+    "slug": "aesthetic-hardcover-daily-planner-notebook-ls-020",
+    "name": "Aesthetic Hardcover Daily Planner Notebook",
+    "shortDesc": "Aesthetic Hardcover Daily Planner Notebook — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "lifestyle",
+    "tags": [
+      "diary",
+      "notebook",
+      "planner",
+      "gift",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 750,
+    "costPrice": 290,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "TC-203",
+    "slug": "redium-black-alarm-clock-tc-203-tc-203",
+    "name": "Redium Black Alarm Clock (TC-203)",
+    "shortDesc": "Redium Black Alarm Clock (TC-203) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "clock",
+      "ghori",
+      "alarm",
+      "watch",
+      "decor",
+      "sample"
+    ],
+    "price": 950,
+    "compareAtPrice": 1500,
+    "costPrice": 580,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 28,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "WC-304",
+    "slug": "digital-wooden-led-alarm-clock-creamy-brown-wc-304-wc-304",
+    "name": "Digital Wooden LED Alarm Clock Creamy Brown (WC-304)",
+    "shortDesc": "Digital Wooden LED Alarm Clock Creamy Brown (WC-304) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "clock",
+      "ghori",
+      "wooden",
+      "led",
+      "alarm",
+      "sample"
+    ],
+    "price": 1150,
+    "compareAtPrice": 1800,
+    "costPrice": 720,
+    "weightGrams": 450,
+    "stock": 9,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-003",
+    "slug": "warm-white-fairy-string-lights-10m-usb-hd-003",
+    "name": "Warm White Fairy String Lights (10m USB)",
+    "shortDesc": "Warm White Fairy String Lights (10m USB) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "light",
+      "led",
+      "fairy",
+      "decor",
+      "sample"
+    ],
+    "price": 320,
+    "compareAtPrice": 490,
+    "costPrice": 175,
+    "weightGrams": 450,
+    "stock": 40,
+    "lowStockAlert": 5,
+    "soldLast30Days": 35,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-004",
+    "slug": "3d-moon-night-lamp-touch-control-15cm-hd-004",
+    "name": "3D Moon Night Lamp Touch Control (15cm)",
+    "shortDesc": "3D Moon Night Lamp Touch Control (15cm) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "lamp",
+      "moon",
+      "light",
+      "night",
+      "sample"
+    ],
+    "price": 990,
+    "compareAtPrice": 1490,
+    "costPrice": 610,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-005",
+    "slug": "minimalist-ceramic-flower-vase-matte-white-hd-005",
+    "name": "Minimalist Ceramic Flower Vase (Matte White)",
+    "shortDesc": "Minimalist Ceramic Flower Vase (Matte White) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "vase",
+      "flower",
+      "ful",
+      "ceramic",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 980,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-006",
+    "slug": "artificial-hanging-ivy-vine-garland-2-pcs-hd-006",
+    "name": "Artificial Hanging Ivy Vine Garland (2 Pcs)",
+    "shortDesc": "Artificial Hanging Ivy Vine Garland (2 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "plant",
+      "gach",
+      "leaf",
+      "decor",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 215,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-007",
+    "slug": "nordic-wooden-wall-floating-shelf-set-of-2-hd-007",
+    "name": "Nordic Wooden Wall Floating Shelf (Set of 2)",
+    "shortDesc": "Nordic Wooden Wall Floating Shelf (Set of 2) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "shelf",
+      "wall",
+      "wood",
+      "decor",
+      "sample"
+    ],
+    "price": 1090,
+    "compareAtPrice": 1650,
+    "costPrice": 680,
+    "weightGrams": 450,
+    "stock": 11,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-008",
+    "slug": "rgb-sunset-projection-ambient-lamp-hd-008",
+    "name": "RGB Sunset Projection Ambient Lamp",
+    "shortDesc": "RGB Sunset Projection Ambient Lamp — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "lamp",
+      "sunset",
+      "rgb",
+      "light",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1190,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-009",
+    "slug": "hexagon-mirror-acrylic-wall-stickers-12-pcs-hd-009",
+    "name": "Hexagon Mirror Acrylic Wall Stickers (12 Pcs)",
+    "shortDesc": "Hexagon Mirror Acrylic Wall Stickers (12 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "mirror",
+      "ayna",
+      "sticker",
+      "wall",
+      "sample"
+    ],
+    "price": 450,
+    "compareAtPrice": 680,
+    "costPrice": 260,
+    "weightGrams": 450,
+    "stock": 25,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-010",
+    "slug": "scented-soy-wax-candle-jar-vanilla-hd-010",
+    "name": "Scented Soy Wax Candle Jar (Vanilla)",
+    "shortDesc": "Scented Soy Wax Candle Jar (Vanilla) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "candle",
+      "mombati",
+      "scent",
+      "gift",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 820,
+    "costPrice": 320,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-011",
+    "slug": "handwoven-macrame-wall-hanging-tapestry-hd-011",
+    "name": "Handwoven Macrame Wall Hanging Tapestry",
+    "shortDesc": "Handwoven Macrame Wall Hanging Tapestry — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "wall",
+      "hanging",
+      "macrame",
+      "decor",
+      "sample"
+    ],
+    "price": 850,
+    "compareAtPrice": 1290,
+    "costPrice": 520,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-012",
+    "slug": "modern-silent-wall-clock-12-inch-rose-gold-hd-012",
+    "name": "Modern Silent Wall Clock 12-Inch (Rose Gold)",
+    "shortDesc": "Modern Silent Wall Clock 12-Inch (Rose Gold) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "clock",
+      "ghori",
+      "wall",
+      "decor",
+      "sample"
+    ],
+    "price": 1250,
+    "compareAtPrice": 1850,
+    "costPrice": 790,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-013",
+    "slug": "velvet-cushion-covers-set-4-pcs-16x16-hd-013",
+    "name": "Velvet Cushion Covers Set (4 Pcs, 16x16\")",
+    "shortDesc": "Velvet Cushion Covers Set (4 Pcs, 16x16\") — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "cushion",
+      "cover",
+      "balis",
+      "sofa",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1190,
+    "costPrice": 470,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 23,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-014",
+    "slug": "tabletop-mini-potted-faux-succulent-3-pcs-hd-014",
+    "name": "Tabletop Mini Potted Faux Succulent (3 Pcs)",
+    "shortDesc": "Tabletop Mini Potted Faux Succulent (3 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "plant",
+      "pot",
+      "table",
+      "decor",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 340,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-015",
+    "slug": "led-digital-mirror-desk-clock-white-hd-015",
+    "name": "LED Digital Mirror Desk Clock (White)",
+    "shortDesc": "LED Digital Mirror Desk Clock (White) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "clock",
+      "ghori",
+      "led",
+      "mirror",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1350,
+    "costPrice": 540,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-016",
+    "slug": "geometric-metal-tea-light-candle-holder-hd-016",
+    "name": "Geometric Metal Tea Light Candle Holder",
+    "shortDesc": "Geometric Metal Tea Light Candle Holder — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "candle",
+      "holder",
+      "metal",
+      "decor",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 720,
+    "costPrice": 280,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-017",
+    "slug": "wooden-photo-frame-collage-set-5-pcs-hd-017",
+    "name": "Wooden Photo Frame Collage Set (5 Pcs)",
+    "shortDesc": "Wooden Photo Frame Collage Set (5 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "frame",
+      "chobi",
+      "photo",
+      "wall",
+      "sample"
+    ],
+    "price": 950,
+    "compareAtPrice": 1450,
+    "costPrice": 590,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-018",
+    "slug": "boho-tassel-cotton-table-runner-180cm-hd-018",
+    "name": "Boho Tassel Cotton Table Runner (180cm)",
+    "shortDesc": "Boho Tassel Cotton Table Runner (180cm) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "table",
+      "runner",
+      "cloth",
+      "decor",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-019",
+    "slug": "warm-led-curtain-string-light-3x3m-hd-019",
+    "name": "Warm LED Curtain String Light (3x3m)",
+    "shortDesc": "Warm LED Curtain String Light (3x3m) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "light",
+      "curtain",
+      "led",
+      "decor",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 980,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "HD-020",
+    "slug": "aesthetic-ceramic-incense-burner-waterfall-hd-020",
+    "name": "Aesthetic Ceramic Incense Burner Waterfall",
+    "shortDesc": "Aesthetic Ceramic Incense Burner Waterfall — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-decor",
+    "tags": [
+      "incense",
+      "smoke",
+      "ceramic",
+      "decor",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 350,
+    "weightGrams": 450,
+    "stock": 17,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-wc304.jpg"
+    ]
+  },
+  {
+    "sku": "SD-101",
+    "slug": "automatic-ceramic-liquid-soap-dispenser-sd-101",
+    "name": "Automatic Ceramic Liquid Soap Dispenser",
+    "shortDesc": "Automatic Ceramic Liquid Soap Dispenser — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "dispenser",
+      "soap",
+      "bathroom",
+      "baksa",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 950,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-002",
+    "slug": "foldable-wardrobe-clothes-organizer-box-2-pcs-he-002",
+    "name": "Foldable Wardrobe Clothes Organizer Box (2 Pcs)",
+    "shortDesc": "Foldable Wardrobe Clothes Organizer Box (2 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "organizer",
+      "box",
+      "kapor",
+      "wardrobe",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 29,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-003",
+    "slug": "under-sink-2-tier-sliding-storage-rack-he-003",
+    "name": "Under-Sink 2-Tier Sliding Storage Rack",
+    "shortDesc": "Under-Sink 2-Tier Sliding Storage Rack — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "rack",
+      "kitchen",
+      "storage",
+      "shelf",
+      "sample"
+    ],
+    "price": 1190,
+    "compareAtPrice": 1750,
+    "costPrice": 740,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-004",
+    "slug": "silicone-kitchen-sink-drain-hair-catcher-2-pcs-he-004",
+    "name": "Silicone Kitchen Sink Drain Hair Catcher (2 Pcs)",
+    "shortDesc": "Silicone Kitchen Sink Drain Hair Catcher (2 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "sink",
+      "drain",
+      "kitchen",
+      "silicone",
+      "sample"
+    ],
+    "price": 190,
+    "compareAtPrice": 290,
+    "costPrice": 95,
+    "weightGrams": 450,
+    "stock": 50,
+    "lowStockAlert": 5,
+    "soldLast30Days": 34,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-005",
+    "slug": "airtight-cereal-grain-storage-containers-4-pcs-he-005",
+    "name": "Airtight Cereal & Grain Storage Containers (4 Pcs)",
+    "shortDesc": "Airtight Cereal & Grain Storage Containers (4 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "box",
+      "container",
+      "kitchen",
+      "airtight",
+      "sample"
+    ],
+    "price": 990,
+    "compareAtPrice": 1490,
+    "costPrice": 620,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-006",
+    "slug": "over-the-door-5-hook-stainless-hanger-rack-he-006",
+    "name": "Over-The-Door 5-Hook Stainless Hanger Rack",
+    "shortDesc": "Over-The-Door 5-Hook Stainless Hanger Rack — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "hook",
+      "hanger",
+      "door",
+      "steel",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 620,
+    "costPrice": 240,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 25,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-007",
+    "slug": "360-spinning-kitchen-spice-organizer-tray-he-007",
+    "name": "360° Spinning Kitchen Spice Organizer Tray",
+    "shortDesc": "360° Spinning Kitchen Spice Organizer Tray — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "tray",
+      "spice",
+      "kitchen",
+      "organizer",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 350,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-008",
+    "slug": "waterproof-silicone-dishwashing-gloves-he-008",
+    "name": "Waterproof Silicone Dishwashing Gloves",
+    "shortDesc": "Waterproof Silicone Dishwashing Gloves — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "gloves",
+      "dish",
+      "kitchen",
+      "clean",
+      "sample"
+    ],
+    "price": 250,
+    "compareAtPrice": 380,
+    "costPrice": 130,
+    "weightGrams": 450,
+    "stock": 40,
+    "lowStockAlert": 5,
+    "soldLast30Days": 27,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-009",
+    "slug": "vacuum-compression-storage-bags-5-pcs-pump-he-009",
+    "name": "Vacuum Compression Storage Bags (5 Pcs + Pump)",
+    "shortDesc": "Vacuum Compression Storage Bags (5 Pcs + Pump) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "bag",
+      "vacuum",
+      "storage",
+      "blanket",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 980,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-010",
+    "slug": "non-slip-bathroom-shower-floor-mat-he-010",
+    "name": "Non-Slip Bathroom Shower Floor Mat",
+    "shortDesc": "Non-Slip Bathroom Shower Floor Mat — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "mat",
+      "bathroom",
+      "shower",
+      "nonslip",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 750,
+    "costPrice": 290,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-011",
+    "slug": "wall-mounted-toothbrush-holder-with-cup-he-011",
+    "name": "Wall-Mounted Toothbrush Holder with Cup",
+    "shortDesc": "Wall-Mounted Toothbrush Holder with Cup — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "toothbrush",
+      "holder",
+      "bathroom",
+      "wall",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 820,
+    "costPrice": 320,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 23,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-012",
+    "slug": "oil-spray-bottle-for-air-fryer-cooking-200ml-he-012",
+    "name": "Oil Spray Bottle for Air Fryer & Cooking 200ml",
+    "shortDesc": "Oil Spray Bottle for Air Fryer & Cooking 200ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "oil",
+      "spray",
+      "bottle",
+      "kitchen",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 220,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 31,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-013",
+    "slug": "collapsible-silicone-food-storage-lunch-box-he-013",
+    "name": "Collapsible Silicone Food Storage Lunch Box",
+    "shortDesc": "Collapsible Silicone Food Storage Lunch Box — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "tiffin",
+      "box",
+      "lunch",
+      "silicone",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 620,
+    "costPrice": 240,
+    "weightGrams": 450,
+    "stock": 25,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-014",
+    "slug": "self-adhesive-cable-management-clips-20-pcs-he-014",
+    "name": "Self-Adhesive Cable Management Clips (20 Pcs)",
+    "shortDesc": "Self-Adhesive Cable Management Clips (20 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "cable",
+      "wire",
+      "clip",
+      "desk",
+      "sample"
+    ],
+    "price": 220,
+    "compareAtPrice": 340,
+    "costPrice": 110,
+    "weightGrams": 450,
+    "stock": 44,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-015",
+    "slug": "stainless-vegetable-peeler-julienne-slicer-he-015",
+    "name": "Stainless Vegetable Peeler & Julienne Slicer",
+    "shortDesc": "Stainless Vegetable Peeler & Julienne Slicer — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "peeler",
+      "cutter",
+      "kitchen",
+      "steel",
+      "sample"
+    ],
+    "price": 280,
+    "compareAtPrice": 420,
+    "costPrice": 145,
+    "weightGrams": 450,
+    "stock": 36,
+    "lowStockAlert": 5,
+    "soldLast30Days": 28,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-016",
+    "slug": "microfiber-reusable-cleaning-cloths-10-pcs-he-016",
+    "name": "Microfiber Reusable Cleaning Cloths (10 Pcs)",
+    "shortDesc": "Microfiber Reusable Cleaning Cloths (10 Pcs) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "cloth",
+      "clean",
+      "kitchen",
+      "microfiber",
+      "sample"
+    ],
+    "price": 340,
+    "compareAtPrice": 490,
+    "costPrice": 185,
+    "weightGrams": 450,
+    "stock": 32,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-017",
+    "slug": "multi-layer-pant-scarf-wardrobe-hanger-he-017",
+    "name": "Multi-Layer Pant & Scarf Wardrobe Hanger",
+    "shortDesc": "Multi-Layer Pant & Scarf Wardrobe Hanger — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "hanger",
+      "wardrobe",
+      "kapor",
+      "closet",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 580,
+    "costPrice": 215,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-018",
+    "slug": "corner-bathroom-shower-caddy-no-drill-he-018",
+    "name": "Corner Bathroom Shower Caddy (No-Drill)",
+    "shortDesc": "Corner Bathroom Shower Caddy (No-Drill) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "caddy",
+      "shelf",
+      "bathroom",
+      "corner",
+      "sample"
+    ],
+    "price": 580,
+    "compareAtPrice": 850,
+    "costPrice": 340,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-019",
+    "slug": "door-bottom-draft-stopper-soundproof-strip-he-019",
+    "name": "Door Bottom Draft Stopper Soundproof Strip",
+    "shortDesc": "Door Bottom Draft Stopper Soundproof Strip — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "door",
+      "strip",
+      "stopper",
+      "seal",
+      "sample"
+    ],
+    "price": 260,
+    "compareAtPrice": 390,
+    "costPrice": 135,
+    "weightGrams": 450,
+    "stock": 38,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "HE-020",
+    "slug": "manual-rotating-garlic-chopper-mini-500ml-he-020",
+    "name": "Manual Rotating Garlic Chopper Mini (500ml)",
+    "shortDesc": "Manual Rotating Garlic Chopper Mini (500ml) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "home-essentials",
+    "tags": [
+      "chopper",
+      "garlic",
+      "onion",
+      "kitchen",
+      "sample"
+    ],
+    "price": 380,
+    "compareAtPrice": 550,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 29,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-dispenser.jpg"
+    ]
+  },
+  {
+    "sku": "CB-001",
+    "slug": "smart-bedroom-clock-combo-tc-203-wc-304-cb-001",
+    "name": "Smart Bedroom Clock Combo (TC-203 + WC-304)",
+    "shortDesc": "Smart Bedroom Clock Combo (TC-203 + WC-304) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "clock",
+      "ghori",
+      "offer",
+      "sample"
+    ],
+    "price": 1950,
+    "compareAtPrice": 3300,
+    "costPrice": 1290,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-002",
+    "slug": "newborn-essentials-pack-pillow-nail-trimmer-cb-002",
+    "name": "Newborn Essentials Pack (Pillow + Nail Trimmer)",
+    "shortDesc": "Newborn Essentials Pack (Pillow + Nail Trimmer) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "baby",
+      "bacca",
+      "pillow",
+      "sample"
+    ],
+    "price": 1250,
+    "compareAtPrice": 2040,
+    "costPrice": 870,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-003",
+    "slug": "oral-care-duo-electric-brush-holder-cb-003",
+    "name": "Oral Care Duo (Electric Brush + Holder)",
+    "shortDesc": "Oral Care Duo (Electric Brush + Holder) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "brush",
+      "holder",
+      "bathroom",
+      "sample"
+    ],
+    "price": 1190,
+    "compareAtPrice": 1950,
+    "costPrice": 790,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-004",
+    "slug": "home-decor-glow-trio-moon-lamp-2-fairy-lights-cb-004",
+    "name": "Home Decor Glow Trio (Moon Lamp + 2 Fairy Lights)",
+    "shortDesc": "Home Decor Glow Trio (Moon Lamp + 2 Fairy Lights) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "lamp",
+      "light",
+      "decor",
+      "sample"
+    ],
+    "price": 1490,
+    "compareAtPrice": 2470,
+    "costPrice": 950,
+    "weightGrams": 450,
+    "stock": 11,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-005",
+    "slug": "kitchen-helper-bundle-oil-spray-chopper-peeler-cb-005",
+    "name": "Kitchen Helper Bundle (Oil Spray + Chopper + Peeler)",
+    "shortDesc": "Kitchen Helper Bundle (Oil Spray + Chopper + Peeler) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "kitchen",
+      "chopper",
+      "oil",
+      "sample"
+    ],
+    "price": 950,
+    "compareAtPrice": 1560,
+    "costPrice": 570,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-006",
+    "slug": "mom-baby-care-gift-box-4-items-cb-006",
+    "name": "Mom & Baby Care Gift Box (4 Items)",
+    "shortDesc": "Mom & Baby Care Gift Box (4 Items) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "gift",
+      "mom",
+      "baby",
+      "sample"
+    ],
+    "price": 1890,
+    "compareAtPrice": 2950,
+    "costPrice": 1220,
+    "weightGrams": 450,
+    "stock": 9,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-007",
+    "slug": "bathroom-upgrade-combo-dispenser-caddy-mat-cb-007",
+    "name": "Bathroom Upgrade Combo (Dispenser + Caddy + Mat)",
+    "shortDesc": "Bathroom Upgrade Combo (Dispenser + Caddy + Mat) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "bathroom",
+      "soap",
+      "mat",
+      "sample"
+    ],
+    "price": 1590,
+    "compareAtPrice": 2450,
+    "costPrice": 1010,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-008",
+    "slug": "wardrobe-tidy-set-2-organizer-boxes-hanger-cb-008",
+    "name": "Wardrobe Tidy Set (2 Organizer Boxes + Hanger)",
+    "shortDesc": "Wardrobe Tidy Set (2 Organizer Boxes + Hanger) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "wardrobe",
+      "box",
+      "hanger",
+      "sample"
+    ],
+    "price": 990,
+    "compareAtPrice": 1630,
+    "costPrice": 630,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-009",
+    "slug": "baby-bath-combo-hooded-towel-cushion-brush-cb-009",
+    "name": "Baby Bath Combo (Hooded Towel + Cushion + Brush)",
+    "shortDesc": "Baby Bath Combo (Hooded Towel + Cushion + Brush) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "baby",
+      "bath",
+      "towel",
+      "sample"
+    ],
+    "price": 1750,
+    "compareAtPrice": 2770,
+    "costPrice": 1150,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-010",
+    "slug": "travel-ready-duo-neck-pillow-luggage-scale-cb-010",
+    "name": "Travel Ready Duo (Neck Pillow + Luggage Scale)",
+    "shortDesc": "Travel Ready Duo (Neck Pillow + Luggage Scale) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "travel",
+      "pillow",
+      "scale",
+      "sample"
+    ],
+    "price": 1050,
+    "compareAtPrice": 1700,
+    "costPrice": 660,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-011",
+    "slug": "grooming-gift-combo-wallet-nail-kit-key-cover-cb-011",
+    "name": "Grooming Gift Combo (Wallet + Nail Kit + Key Cover)",
+    "shortDesc": "Grooming Gift Combo (Wallet + Nail Kit + Key Cover) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "gift",
+      "wallet",
+      "men",
+      "sample"
+    ],
+    "price": 1050,
+    "compareAtPrice": 1720,
+    "costPrice": 610,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-012",
+    "slug": "study-desk-trio-led-clock-pen-stand-clips-cb-012",
+    "name": "Study Desk Trio (LED Clock + Pen Stand + Clips)",
+    "shortDesc": "Study Desk Trio (LED Clock + Pen Stand + Clips) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "desk",
+      "clock",
+      "study",
+      "sample"
+    ],
+    "price": 1550,
+    "compareAtPrice": 2510,
+    "costPrice": 960,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-013",
+    "slug": "baby-feeding-starter-set-bib-dispenser-brush-cb-013",
+    "name": "Baby Feeding Starter Set (Bib + Dispenser + Brush)",
+    "shortDesc": "Baby Feeding Starter Set (Bib + Dispenser + Brush) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "baby",
+      "feeding",
+      "bib",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1270,
+    "costPrice": 470,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-014",
+    "slug": "safe-home-childproof-bundle-corners-locks-cb-014",
+    "name": "Safe Home Childproof Bundle (Corners + Locks)",
+    "shortDesc": "Safe Home Childproof Bundle (Corners + Locks) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "safety",
+      "baby",
+      "lock",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 800,
+    "costPrice": 265,
+    "weightGrams": 450,
+    "stock": 24,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-015",
+    "slug": "rainy-day-combo-umbrella-shoe-foam-cb-015",
+    "name": "Rainy Day Combo (Umbrella + Shoe Foam)",
+    "shortDesc": "Rainy Day Combo (Umbrella + Shoe Foam) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "umbrella",
+      "shoe",
+      "rain",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1270,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 13,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-016",
+    "slug": "cozy-evening-pack-sunset-lamp-scented-candle-cb-016",
+    "name": "Cozy Evening Pack (Sunset Lamp + Scented Candle)",
+    "shortDesc": "Cozy Evening Pack (Sunset Lamp + Scented Candle) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "lamp",
+      "candle",
+      "gift",
+      "sample"
+    ],
+    "price": 1250,
+    "compareAtPrice": 2010,
+    "costPrice": 790,
+    "weightGrams": 450,
+    "stock": 13,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-017",
+    "slug": "diaper-go-bag-combo-backpack-changing-mat-cb-017",
+    "name": "Diaper Go Bag Combo (Backpack + Changing Mat)",
+    "shortDesc": "Diaper Go Bag Combo (Backpack + Changing Mat) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "diaper",
+      "bag",
+      "baby",
+      "sample"
+    ],
+    "price": 2050,
+    "compareAtPrice": 3240,
+    "costPrice": 1340,
+    "weightGrams": 450,
+    "stock": 9,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-018",
+    "slug": "laundry-saver-bundle-lint-remover-vacuum-bags-cb-018",
+    "name": "Laundry Saver Bundle (Lint Remover + Vacuum Bags)",
+    "shortDesc": "Laundry Saver Bundle (Lint Remover + Vacuum Bags) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "lint",
+      "vacuum",
+      "home",
+      "sample"
+    ],
+    "price": 1150,
+    "compareAtPrice": 1870,
+    "costPrice": 730,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-019",
+    "slug": "green-wall-decor-set-2-ivy-vines-mini-plants-cb-019",
+    "name": "Green Wall Decor Set (2 Ivy Vines + Mini Plants)",
+    "shortDesc": "Green Wall Decor Set (2 Ivy Vines + Mini Plants) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "plant",
+      "decor",
+      "wall",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1480,
+    "costPrice": 550,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "CB-020",
+    "slug": "couple-gift-clock-pair-black-purple-tc-series-cb-020",
+    "name": "Couple Gift Clock Pair (Black + Purple TC Series)",
+    "shortDesc": "Couple Gift Clock Pair (Black + Purple TC Series) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "combo-deals",
+    "tags": [
+      "combo",
+      "clock",
+      "ghori",
+      "gift",
+      "sample"
+    ],
+    "price": 1850,
+    "compareAtPrice": 3150,
+    "costPrice": 1260,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 15,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "SET-USB",
+    "slug": "rechargeable-sonic-electric-toothbrush-usb-set-usb",
+    "name": "Rechargeable Sonic Electric Toothbrush (USB)",
+    "shortDesc": "Rechargeable Sonic Electric Toothbrush (USB) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "toothbrush",
+      "brush",
+      "brash",
+      "sonic",
+      "usb",
+      "sample"
+    ],
+    "price": 750,
+    "compareAtPrice": 1250,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 3,
+    "lowStockAlert": 5,
+    "soldLast30Days": 35,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "TC-208",
+    "slug": "honey-time-alarm-clock-purple-colour-tc-208-tc-208",
+    "name": "Honey Time Alarm Clock Purple Colour (TC-208)",
+    "shortDesc": "Honey Time Alarm Clock Purple Colour (TC-208) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "clock",
+      "ghori",
+      "alarm",
+      "gift",
+      "sample"
+    ],
+    "price": 1050,
+    "compareAtPrice": 1650,
+    "costPrice": 690,
+    "weightGrams": 450,
+    "stock": 5,
+    "lowStockAlert": 5,
+    "soldLast30Days": 11,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-003",
+    "slug": "mini-rechargeable-hand-fan-3-speed-usb-gd-003",
+    "name": "Mini Rechargeable Hand Fan (3 Speed, USB)",
+    "shortDesc": "Mini Rechargeable Hand Fan (3 Speed, USB) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "fan",
+      "pakha",
+      "mini",
+      "usb",
+      "sample"
+    ],
+    "price": 490,
+    "compareAtPrice": 750,
+    "costPrice": 290,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 33,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-004",
+    "slug": "clip-on-led-selfie-ring-light-for-phone-gd-004",
+    "name": "Clip-On LED Selfie Ring Light for Phone",
+    "shortDesc": "Clip-On LED Selfie Ring Light for Phone — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "light",
+      "ring",
+      "selfie",
+      "phone",
+      "sample"
+    ],
+    "price": 350,
+    "compareAtPrice": 520,
+    "costPrice": 185,
+    "weightGrams": 450,
+    "stock": 32,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-005",
+    "slug": "flexible-octopus-phone-tripod-stand-gd-005",
+    "name": "Flexible Octopus Phone Tripod Stand",
+    "shortDesc": "Flexible Octopus Phone Tripod Stand — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "tripod",
+      "stand",
+      "phone",
+      "camera",
+      "sample"
+    ],
+    "price": 390,
+    "compareAtPrice": 590,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-006",
+    "slug": "3-in-1-fast-charging-braided-usb-cable-gd-006",
+    "name": "3-in-1 Fast Charging Braided USB Cable",
+    "shortDesc": "3-in-1 Fast Charging Braided USB Cable — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "cable",
+      "charger",
+      "usb",
+      "type-c",
+      "sample"
+    ],
+    "price": 320,
+    "compareAtPrice": 490,
+    "costPrice": 165,
+    "weightGrams": 450,
+    "stock": 45,
+    "lowStockAlert": 5,
+    "soldLast30Days": 38,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-007",
+    "slug": "portable-mini-bluetooth-speaker-metal-gd-007",
+    "name": "Portable Mini Bluetooth Speaker (Metal)",
+    "shortDesc": "Portable Mini Bluetooth Speaker (Metal) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "sound",
+      "music",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1350,
+    "costPrice": 550,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-008",
+    "slug": "usb-rechargeable-motion-sensor-night-light-gd-008",
+    "name": "USB Rechargeable Motion Sensor Night Light",
+    "shortDesc": "USB Rechargeable Motion Sensor Night Light — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "light",
+      "sensor",
+      "motion",
+      "usb",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 620,
+    "costPrice": 240,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 27,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-009",
+    "slug": "adjustable-aluminum-laptop-desk-stand-gd-009",
+    "name": "Adjustable Aluminum Laptop Desk Stand",
+    "shortDesc": "Adjustable Aluminum Laptop Desk Stand — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "laptop",
+      "stand",
+      "desk",
+      "aluminum",
+      "sample"
+    ],
+    "price": 850,
+    "compareAtPrice": 1290,
+    "costPrice": 520,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-010",
+    "slug": "electric-mini-coffee-egg-milk-frother-gd-010",
+    "name": "Electric Mini Coffee & Egg Milk Frother",
+    "shortDesc": "Electric Mini Coffee & Egg Milk Frother — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "frother",
+      "coffee",
+      "blender",
+      "mini",
+      "sample"
+    ],
+    "price": 340,
+    "compareAtPrice": 490,
+    "costPrice": 185,
+    "weightGrams": 450,
+    "stock": 34,
+    "lowStockAlert": 5,
+    "soldLast30Days": 29,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-011",
+    "slug": "rechargeable-electric-mosquito-killer-racket-gd-011",
+    "name": "Rechargeable Electric Mosquito Killer Racket",
+    "shortDesc": "Rechargeable Electric Mosquito Killer Racket — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "mosquito",
+      "bat",
+      "moshari",
+      "electric",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 890,
+    "costPrice": 360,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 31,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-012",
+    "slug": "foldable-desktop-phone-tablet-holder-gd-012",
+    "name": "Foldable Desktop Phone & Tablet Holder",
+    "shortDesc": "Foldable Desktop Phone & Tablet Holder — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "stand",
+      "phone",
+      "tablet",
+      "desk",
+      "sample"
+    ],
+    "price": 290,
+    "compareAtPrice": 450,
+    "costPrice": 150,
+    "weightGrams": 450,
+    "stock": 40,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-013",
+    "slug": "digital-kitchen-food-weight-scale-10kg-gd-013",
+    "name": "Digital Kitchen Food Weight Scale (10kg)",
+    "shortDesc": "Digital Kitchen Food Weight Scale (10kg) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "scale",
+      "weight",
+      "kitchen",
+      "digital",
+      "sample"
+    ],
+    "price": 520,
+    "compareAtPrice": 790,
+    "costPrice": 310,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-014",
+    "slug": "mini-wireless-keyboard-vacuum-cleaner-gd-014",
+    "name": "Mini Wireless Keyboard Vacuum Cleaner",
+    "shortDesc": "Mini Wireless Keyboard Vacuum Cleaner — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "vacuum",
+      "cleaner",
+      "mini",
+      "usb",
+      "sample"
+    ],
+    "price": 690,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-015",
+    "slug": "smart-plug-wifi-timer-socket-10a-gd-015",
+    "name": "Smart Plug WiFi Timer Socket (10A)",
+    "shortDesc": "Smart Plug WiFi Timer Socket (10A) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "plug",
+      "smart",
+      "wifi",
+      "timer",
+      "sample"
+    ],
+    "price": 790,
+    "compareAtPrice": 1190,
+    "costPrice": 490,
+    "weightGrams": 450,
+    "stock": 13,
+    "lowStockAlert": 5,
+    "soldLast30Days": 12,
+    "displayLevel": "C",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-016",
+    "slug": "wireless-optical-silent-mouse-2-4ghz-gd-016",
+    "name": "Wireless Optical Silent Mouse (2.4GHz)",
+    "shortDesc": "Wireless Optical Silent Mouse (2.4GHz) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "mouse",
+      "wireless",
+      "computer",
+      "pc",
+      "sample"
+    ],
+    "price": 450,
+    "compareAtPrice": 680,
+    "costPrice": 260,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 25,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-017",
+    "slug": "portable-mini-heat-bag-sealer-usb-gd-017",
+    "name": "Portable Mini Heat Bag Sealer (USB)",
+    "shortDesc": "Portable Mini Heat Bag Sealer (USB) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "sealer",
+      "bag",
+      "mini",
+      "kitchen",
+      "sample"
+    ],
+    "price": 380,
+    "compareAtPrice": 550,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 26,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-018",
+    "slug": "eye-care-foldable-led-reading-desk-lamp-gd-018",
+    "name": "Eye-Care Foldable LED Reading Desk Lamp",
+    "shortDesc": "Eye-Care Foldable LED Reading Desk Lamp — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "lamp",
+      "desk",
+      "study",
+      "led",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1350,
+    "costPrice": 540,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-019",
+    "slug": "usb-ultrasonic-mini-air-humidifier-300ml-gd-019",
+    "name": "USB Ultrasonic Mini Air Humidifier (300ml)",
+    "shortDesc": "USB Ultrasonic Mini Air Humidifier (300ml) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "humidifier",
+      "mist",
+      "usb",
+      "room",
+      "sample"
+    ],
+    "price": 550,
+    "compareAtPrice": 820,
+    "costPrice": 330,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 16,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "GD-020",
+    "slug": "magnetic-phone-car-mount-air-vent-holder-gd-020",
+    "name": "Magnetic Phone Car Mount Air Vent Holder",
+    "shortDesc": "Magnetic Phone Car Mount Air Vent Holder — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "gadgets",
+    "tags": [
+      "car",
+      "holder",
+      "phone",
+      "magnet",
+      "sample"
+    ],
+    "price": 360,
+    "compareAtPrice": 550,
+    "costPrice": 195,
+    "weightGrams": 450,
+    "stock": 30,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-toothbrush.jpg"
+    ]
+  },
+  {
+    "sku": "OF-001",
+    "slug": "flash-deal-digital-wooden-clock-wc-304-limited-of-001",
+    "name": "Flash Deal: Digital Wooden Clock (WC-304 Limited)",
+    "shortDesc": "Flash Deal: Digital Wooden Clock (WC-304 Limited) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "discount",
+      "clock",
+      "ghori",
+      "sample"
+    ],
+    "price": 990,
+    "compareAtPrice": 1800,
+    "costPrice": 720,
+    "weightGrams": 450,
+    "stock": 8,
+    "lowStockAlert": 5,
+    "soldLast30Days": 30,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-002",
+    "slug": "super-saver-baby-nail-trimmer-special-price-of-002",
+    "name": "Super Saver: Baby Nail Trimmer Special Price",
+    "shortDesc": "Super Saver: Baby Nail Trimmer Special Price — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "baby",
+      "trimmer",
+      "discount",
+      "sample"
+    ],
+    "price": 499,
+    "compareAtPrice": 890,
+    "costPrice": 360,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 34,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-003",
+    "slug": "eid-special-sonic-toothbrush-usb-mega-off-of-003",
+    "name": "Eid Special: Sonic Toothbrush (USB) Mega Off",
+    "shortDesc": "Eid Special: Sonic Toothbrush (USB) Mega Off — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "eid",
+      "brush",
+      "sonic",
+      "sample"
+    ],
+    "price": 649,
+    "compareAtPrice": 1250,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 29,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-004",
+    "slug": "clearance-ceramic-soap-dispenser-single-of-004",
+    "name": "Clearance: Ceramic Soap Dispenser Single",
+    "shortDesc": "Clearance: Ceramic Soap Dispenser Single — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "soap",
+      "dispenser",
+      "sale",
+      "sample"
+    ],
+    "price": 549,
+    "compareAtPrice": 950,
+    "costPrice": 390,
+    "weightGrams": 450,
+    "stock": 15,
+    "lowStockAlert": 5,
+    "soldLast30Days": 22,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-005",
+    "slug": "weekend-deal-3d-moon-lamp-gift-edition-of-005",
+    "name": "Weekend Deal: 3D Moon Lamp Gift Edition",
+    "shortDesc": "Weekend Deal: 3D Moon Lamp Gift Edition — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "moon",
+      "lamp",
+      "gift",
+      "sample"
+    ],
+    "price": 850,
+    "compareAtPrice": 1490,
+    "costPrice": 610,
+    "weightGrams": 450,
+    "stock": 11,
+    "lowStockAlert": 5,
+    "soldLast30Days": 20,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-006",
+    "slug": "hot-deal-baby-head-shaping-mustard-pillow-of-006",
+    "name": "Hot Deal: Baby Head Shaping Mustard Pillow",
+    "shortDesc": "Hot Deal: Baby Head Shaping Mustard Pillow — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "pillow",
+      "balis",
+      "baby",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 1150,
+    "costPrice": 520,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 27,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-007",
+    "slug": "hot-deal-mini-hand-fan-rechargeable-of-007",
+    "name": "Hot Deal: Mini Hand Fan Rechargeable",
+    "shortDesc": "Hot Deal: Mini Hand Fan Rechargeable — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "fan",
+      "mini",
+      "summer",
+      "sample"
+    ],
+    "price": 399,
+    "compareAtPrice": 750,
+    "costPrice": 290,
+    "weightGrams": 450,
+    "stock": 20,
+    "lowStockAlert": 5,
+    "soldLast30Days": 31,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-008",
+    "slug": "mega-off-foldable-baby-mosquito-net-of-008",
+    "name": "Mega Off: Foldable Baby Mosquito Net",
+    "shortDesc": "Mega Off: Foldable Baby Mosquito Net — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "moshari",
+      "net",
+      "baby",
+      "sample"
+    ],
+    "price": 590,
+    "compareAtPrice": 1050,
+    "costPrice": 420,
+    "weightGrams": 450,
+    "stock": 16,
+    "lowStockAlert": 5,
+    "soldLast30Days": 25,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-009",
+    "slug": "budget-pick-led-fairy-string-lights-10m-of-009",
+    "name": "Budget Pick: LED Fairy String Lights (10m)",
+    "shortDesc": "Budget Pick: LED Fairy String Lights (10m) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "light",
+      "fairy",
+      "decor",
+      "sample"
+    ],
+    "price": 249,
+    "compareAtPrice": 490,
+    "costPrice": 175,
+    "weightGrams": 450,
+    "stock": 35,
+    "lowStockAlert": 5,
+    "soldLast30Days": 36,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-010",
+    "slug": "today-only-oil-spray-cooking-bottle-of-010",
+    "name": "Today Only: Oil Spray Cooking Bottle",
+    "shortDesc": "Today Only: Oil Spray Cooking Bottle — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "oil",
+      "spray",
+      "kitchen",
+      "sample"
+    ],
+    "price": 299,
+    "compareAtPrice": 590,
+    "costPrice": 220,
+    "weightGrams": 450,
+    "stock": 28,
+    "lowStockAlert": 5,
+    "soldLast30Days": 28,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-011",
+    "slug": "flash-sale-electric-lint-remover-shaver-of-011",
+    "name": "Flash Sale: Electric Lint Remover Shaver",
+    "shortDesc": "Flash Sale: Electric Lint Remover Shaver — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "lint",
+      "shaver",
+      "home",
+      "sample"
+    ],
+    "price": 499,
+    "compareAtPrice": 890,
+    "costPrice": 350,
+    "weightGrams": 450,
+    "stock": 17,
+    "lowStockAlert": 5,
+    "soldLast30Days": 23,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-012",
+    "slug": "best-value-waterproof-baby-urine-mat-l-of-012",
+    "name": "Best Value: Waterproof Baby Urine Mat (L)",
+    "shortDesc": "Best Value: Waterproof Baby Urine Mat (L) — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "mat",
+      "urine",
+      "baby",
+      "sample"
+    ],
+    "price": 460,
+    "compareAtPrice": 790,
+    "costPrice": 330,
+    "weightGrams": 450,
+    "stock": 19,
+    "lowStockAlert": 5,
+    "soldLast30Days": 24,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-013",
+    "slug": "bundle-deal-3-in-1-usb-cable-pack-of-2-of-013",
+    "name": "Bundle Deal: 3-in-1 USB Cable Pack of 2",
+    "shortDesc": "Bundle Deal: 3-in-1 USB Cable Pack of 2 — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "cable",
+      "usb",
+      "combo",
+      "sample"
+    ],
+    "price": 520,
+    "compareAtPrice": 980,
+    "costPrice": 330,
+    "weightGrams": 450,
+    "stock": 22,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-014",
+    "slug": "flash-deal-sunset-projection-lamp-of-014",
+    "name": "Flash Deal: Sunset Projection Lamp",
+    "shortDesc": "Flash Deal: Sunset Projection Lamp — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "lamp",
+      "sunset",
+      "decor",
+      "sample"
+    ],
+    "price": 650,
+    "compareAtPrice": 1190,
+    "costPrice": 480,
+    "weightGrams": 450,
+    "stock": 13,
+    "lowStockAlert": 5,
+    "soldLast30Days": 18,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-015",
+    "slug": "value-pick-mini-garlic-chopper-500ml-of-015",
+    "name": "Value Pick: Mini Garlic Chopper 500ml",
+    "shortDesc": "Value Pick: Mini Garlic Chopper 500ml — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "chopper",
+      "kitchen",
+      "sale",
+      "sample"
+    ],
+    "price": 299,
+    "compareAtPrice": 550,
+    "costPrice": 210,
+    "weightGrams": 450,
+    "stock": 25,
+    "lowStockAlert": 5,
+    "soldLast30Days": 29,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": true,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-016",
+    "slug": "clearance-vintage-wooden-alarm-clock-of-016",
+    "name": "Clearance: Vintage Wooden Alarm Clock",
+    "shortDesc": "Clearance: Vintage Wooden Alarm Clock — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "clock",
+      "wooden",
+      "sale",
+      "sample"
+    ],
+    "price": 890,
+    "compareAtPrice": 1600,
+    "costPrice": 710,
+    "weightGrams": 450,
+    "stock": 9,
+    "lowStockAlert": 5,
+    "soldLast30Days": 14,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-017",
+    "slug": "deal-of-the-week-bluetooth-mini-speaker-of-017",
+    "name": "Deal of the Week: Bluetooth Mini Speaker",
+    "shortDesc": "Deal of the Week: Bluetooth Mini Speaker — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "speaker",
+      "bluetooth",
+      "sale",
+      "sample"
+    ],
+    "price": 750,
+    "compareAtPrice": 1350,
+    "costPrice": 550,
+    "weightGrams": 450,
+    "stock": 12,
+    "lowStockAlert": 5,
+    "soldLast30Days": 17,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-018",
+    "slug": "mom-special-postpartum-recovery-belt-of-018",
+    "name": "Mom Special: Postpartum Recovery Belt",
+    "shortDesc": "Mom Special: Postpartum Recovery Belt — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "belt",
+      "mom",
+      "sale",
+      "sample"
+    ],
+    "price": 750,
+    "compareAtPrice": 1350,
+    "costPrice": 540,
+    "weightGrams": 450,
+    "stock": 14,
+    "lowStockAlert": 5,
+    "soldLast30Days": 19,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-019",
+    "slug": "flash-sale-digital-kitchen-weight-scale-of-019",
+    "name": "Flash Sale: Digital Kitchen Weight Scale",
+    "shortDesc": "Flash Sale: Digital Kitchen Weight Scale — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "scale",
+      "kitchen",
+      "sale",
+      "sample"
+    ],
+    "price": 420,
+    "compareAtPrice": 790,
+    "costPrice": 310,
+    "weightGrams": 450,
+    "stock": 18,
+    "lowStockAlert": 5,
+    "soldLast30Days": 21,
+    "displayLevel": "B",
+    "visible": true,
+    "featured": false,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  },
+  {
+    "sku": "OF-020",
+    "slug": "limited-drop-redium-black-alarm-clock-of-020",
+    "name": "Limited Drop: Redium Black Alarm Clock",
+    "shortDesc": "Limited Drop: Redium Black Alarm Clock — ক্যাশ অন ডেলিভারি সারা বাংলাদেশে। (নমুনা পণ্য — অ্যাডমিন প্যানেল থেকে এডিট বা মুছে ফেলা যাবে)",
+    "categorySlug": "offers",
+    "tags": [
+      "offer",
+      "clock",
+      "ghori",
+      "tc203",
+      "sample"
+    ],
+    "price": 849,
+    "compareAtPrice": 1500,
+    "costPrice": 580,
+    "weightGrams": 450,
+    "stock": 10,
+    "lowStockAlert": 5,
+    "soldLast30Days": 26,
+    "displayLevel": "A",
+    "visible": true,
+    "featured": true,
+    "isNewBadge": false,
+    "images": [
+      "/images/demo-tc203.jpg"
+    ]
+  }
+]

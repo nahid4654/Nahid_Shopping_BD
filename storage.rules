@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Product & review uploads go through server-side guarded Cloudflare R2/S3.
+    // Default DENY all direct browser uploads to Firebase Storage.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -6,7 +6,7 @@ import { completeFirebaseRedirectIfAny, signOutCustomer } from "@/lib/firebase-c
 
 export default function AccountPage() {
   const [customer, setCustomer] = useState<any>(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [orders, setOrders] = useState<any[]>([]);
   const [msg, setMsg] = useState("");
 

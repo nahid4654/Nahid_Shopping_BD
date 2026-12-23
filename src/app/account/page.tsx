@@ -1,61 +1,26 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { CustomerAuthPanel } from "@/components/CustomerAuthPanel";
-import { completeFirebaseRedirectIfAny, signOutCustomer } from "@/lib/firebase-client";
+import { signOutCustomer } from "@/lib/firebase-client";
 
 export default function AccountPage() {
   const [customer, setCustomer] = useState<any>(null);
-  const [loading, setLoading] = useState(false);
   const [orders, setOrders] = useState<any[]>([]);
   const [msg, setMsg] = useState("");
 
   const loadOrders = async () => {
-    const res = await fetch("/api/customer/orders");
-    const data = await res.json().catch(() => ({}));
-    if (res.ok) {
-      setOrders(data.orders || []);
-      if (data.message) setMsg(data.message);
-      else if (!data.orders?.length) setMsg("এখনো কোনো অর্ডার নেই।");
-    }
-  };
-  useEffect(() => {
-    let done = false;
-    const timer = setTimeout(() => {
-      if (!done) setLoading(false);
-    }, 3000);
-
-    (async () => {
-      try {
-        const redirected = await completeFirebaseRedirectIfAny("customer");
-        if (redirected) {
-          setCustomer(redirected);
-          await loadOrders();
-          done = true;
-          clearTimeout(timer);
-          setLoading(false);
-          return;
-        }
-      } catch (e: any) {
-        setMsg(e?.message || "লগইন যাচাই হয়নি");
+    try {
+      const res = await fetch("/api/customer/orders");
+      const data = await res.json().catch(() => ({}));
+      if (res.ok) {
+        setOrders(data.orders || []);
+        if (data.message) setMsg(data.message);
+        else if (!data.orders?.length) setMsg("এখনো কোনো অর্ডার নেই।");
       }
-      try {
-        const res = await fetch("/api/auth/customer-session");
-        if (res.ok) {
-          const d = await res.json();
-          if (d.customer) {
-            setCustomer(d.customer);
-            await loadOrders();
-          }
-        }
-      } catch {}
-      done = true;
-      clearTimeout(timer);
-      setLoading(false);
-    })();
+    } catch {}
+  };
 
-    return () => clearTimeout(timer);
-  }, []);
   return (
     <main className="min-h-screen bg-[#FAF9F6] text-[#1C1917] pb-20">
       <header className="sticky top-0 z-30 bg-white border-b border-[#E7E5E4] px-4 py-3 flex items-center justify-between">
@@ -69,9 +34,7 @@ export default function AccountPage() {
       </header>
 
       <div className="max-w-md mx-auto p-4 space-y-4">
-        {loading ? (
-          <div className="bg-white rounded-2xl p-6 text-center text-sm text-[#57534E]">যাচাই হচ্ছে...</div>
-        ) : !customer ? (
+        {!customer ? (
           <div className="bg-white border border-[#E7E5E4] rounded-2xl p-5">
             <CustomerAuthPanel
               title="আমার অ্যাকাউন্ট"

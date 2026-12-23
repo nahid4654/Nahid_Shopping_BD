@@ -23,6 +23,7 @@ import {
 import { HeroAutoSlider, type HeroBanner } from "@/components/HeroAutoSlider";
 import { completeFirebaseRedirectIfAny, signInCustomerWithGoogleFirebase } from "@/lib/firebase-client";
 import { CustomerAuthPanel } from "@/components/CustomerAuthPanel";
+import { flyToCart } from "@/lib/fly-to-cart";
 
 const TOP_CATEGORIES = [
   { slug: "baby-care", name: "Baby Care", img: "/images/thermometer.jpg" },
@@ -356,10 +357,12 @@ export default function StorefrontApp({
             </Link>
           )}
 
-          <button
+                    <button
             type="button"
+            data-cart-target
             onClick={() => setDrawerOpen(true)}
             aria-label="Cart"
+                      
             className="relative h-9 px-2.5 rounded-xl border border-[#E7E5E4] bg-white flex items-center justify-center shrink-0"
           >
             <ShoppingCart className="w-4 h-4" />
@@ -612,7 +615,11 @@ export default function StorefrontApp({
                     <div className="grid grid-cols-2 gap-1.5 pt-1.5">
                       <button
                         type="button"
-                        onClick={() => addToCart(p, true)}
+                         onClick={(e) => {
+                          flyToCart(e.currentTarget, p.imageUrl);
+                          addToCart(p, false);
+                        }}
+                        
                         className="h-8 rounded-lg border border-[#E7E5E4] text-[10px] sm:text-[11px] font-semibold hover:bg-stone-50"
                       >
                         Add to cart

@@ -1,8 +1,8 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { CustomerAuthPanel } from "@/components/CustomerAuthPanel";
-import { signOutCustomer } from "@/lib/firebase-client";
+import { completeFirebaseRedirectIfAny, signOutCustomer } from "@/lib/firebase-client";
 
 export default function AccountPage() {
   const [customer, setCustomer] = useState<any>(null);
@@ -21,6 +21,36 @@ export default function AccountPage() {
     } catch {}
   };
 
+  useEffect(() => {
+    let active = true;
+    const withTimeout = <T,>(p: Promise<T>, ms = 3000): Promise<T | null> =>
+      Promise.race([
+        p.catch(() => null),
+        new Promise<null>((r) => setTimeout(() => r(null), ms)),
+      ]);
+
+    (async () => {
+      const redirected = await withTimeout(completeFirebaseRedirectIfAny("customer"), 4000);
+      if (active && redirected) {
+        setCustomer(redirected);
+        await loadOrders();
+        return;
+      }
+      const res = await withTimeout(fetch("/api/auth/customer-session"), 3000);
+      if (active && res?.ok) {
+        const d = await res.json().catch(() => ({}));
+        if (d.customer) {
+          setCustomer(d.customer);
+          await loadOrders();
+        }
+      }
+    })();
+
+    return () => {
+      active = false;
+    };
+  }, []);
+
   return (
     <main className="min-h-screen bg-[#FAF9F6] text-[#1C1917] pb-20">
       <header className="sticky top-0 z-30 bg-white border-b border-[#E7E5E4] px-4 py-3 flex items-center justify-between">
@@ -36,6 +66,7 @@ export default function AccountPage() {
       <div className="max-w-md mx-auto p-4 space-y-4">
         {!customer ? (
           <div className="bg-white border border-[#E7E5E4] rounded-2xl p-5">
+            {msg && <p className="text-xs text-red-600 mb-3 text-center">{msg}</p>}
             <CustomerAuthPanel
               title="আমার অ্যাকাউন্ট"
               subtitle="অর্ডার হিস্ট্রি ও ডেলিভারি স্ট্যাটাস দেখতে সাইন ইন করুন।"

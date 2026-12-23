@@ -4,10 +4,23 @@ import type { NextRequest } from 'next/server';
 const CUSTOM_ADMIN_PATH = process.env.ADMIN_BASE_PATH || '/admin';
 const IS_PROD = process.env.NODE_ENV === 'production';
 
-function buildCspHeader(nonce: string): string {
+// These pages are rendered per request (force-dynamic), so Next.js can add the nonce to their scripts.
+// Other pages are built ahead of time and have no nonce; a nonce policy would block all their JavaScript.
+function supportsNonce(pathname: string): boolean {
+  return (
+    pathname === '/' ||
+    pathname === '/admin' ||
+    pathname.startsWith('/ad/') ||
+    pathname.startsWith('/lp/')
+  );
+}
+
+function buildCspHeader(nonce: string | null): string {
+  const inline = nonce ? `'nonce-${nonce}'` : `'unsafe-inline'`;
+  const strict = nonce ? ` 'strict-dynamic'` : '';
   const scriptSrc = IS_PROD
-    ? `script-src 'self' 'nonce-${nonce}' 'strict-dynamic' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com`
-    : `script-src 'self' 'nonce-${nonce}' 'unsafe-eval' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com`;
+    ? `script-src 'self' ${inline}${strict} https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com`
+    : `script-src 'self' ${inline} 'unsafe-eval' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com`;
 
   return [
     "default-src 'self'",
@@ -41,11 +54,11 @@ export function middleware(req: NextRequest) {
     }
   }
 
-  const nonce = btoa(crypto.randomUUID());
+  const nonce = supportsNonce(pathname) ? btoa(crypto.randomUUID()) : null;
   const cspHeader = buildCspHeader(nonce);
 
   const requestHeaders = new Headers(req.headers);
-  requestHeaders.set('x-nonce', nonce);
+  if (nonce) requestHeaders.set('x-nonce', nonce);
   requestHeaders.set('Content-Security-Policy', cspHeader);
 
   const res = NextResponse.next({ request: { headers: requestHeaders } });

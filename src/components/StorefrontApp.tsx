@@ -21,7 +21,8 @@ import {
   Star,
 } from "lucide-react";
 import { HeroAutoSlider, type HeroBanner } from "@/components/HeroAutoSlider";
-import { signInCustomerWithGoogleFirebase } from "@/lib/firebase-client";
+import { completeFirebaseRedirectIfAny } from "@/lib/firebase-client";
+import { CustomerAuthPanel } from "@/components/CustomerAuthPanel";
 
 const TOP_CATEGORIES = [
   { slug: "baby-care", name: "Baby Care", img: "/images/thermometer.jpg" },
@@ -38,6 +39,7 @@ const TOP_CATEGORIES = [
 const PRICE_CHIPS = [
   { key: "all", label: "সব দাম" },
   { key: "u300", label: "Under ৳300" },
+  { key: "u500", label: "Under ৳500" },
   { key: "300_700", label: "৳300–700" },
   { key: "700_1500", label: "৳700–1500" },
   { key: "1500p", label: "৳1500+" },
@@ -109,10 +111,22 @@ export default function StorefrontApp({
       const wl = localStorage.getItem("nsbd_wishlist");
       if (wl) setWishlist(JSON.parse(wl));
     } catch {}
-    fetch("/api/auth/customer-session")
-      .then((r) => r.json())
-      .then((d) => setCustomer(d.customer || null))
-      .catch(() => {});
+    completeFirebaseRedirectIfAny("customer")
+      .then((c) => {
+        if (c) setCustomer(c);
+        else {
+          fetch("/api/auth/customer-session")
+            .then((r) => r.json())
+            .then((d) => setCustomer(d.customer || null))
+            .catch(() => {});
+        }
+      })
+      .catch(() => {
+        fetch("/api/auth/customer-session")
+          .then((r) => r.json())
+          .then((d) => setCustomer(d.customer || null))
+          .catch(() => {});
+      });
   }, []);
 
   useEffect(() => {
@@ -247,6 +261,7 @@ export default function StorefrontApp({
       }
     }
     if (priceChip === "u300") list = list.filter((p) => p.price < 300);
+    if (priceChip === "u500") list = list.filter((p) => p.price < 500);
     if (priceChip === "300_700") list = list.filter((p) => p.price >= 300 && p.price <= 700);
     if (priceChip === "700_1500") list = list.filter((p) => p.price > 700 && p.price <= 1500);
     if (priceChip === "1500p") list = list.filter((p) => p.price > 1500);
@@ -439,7 +454,7 @@ export default function StorefrontApp({
             {[
               { label: "Best Sellers", action: () => { setActiveCat("all"); setPriceChip("all"); scrollToProducts(); } },
               { label: "New Arrivals", action: () => { setActiveCat("all"); setSortBy("featured"); scrollToProducts(); } },
-              { label: "Under ৳500", action: () => { setActiveCat("all"); setPriceChip("u300"); scrollToProducts(); } },
+              { label: "Under ৳500", action: () => { setActiveCat("all"); setPriceChip("u500"); scrollToProducts(); } },
             ].map((s) => (
               <button
                 key={s.label}
@@ -897,28 +912,30 @@ export default function StorefrontApp({
         </div>
       )}
 
-      {/* 1-TAP CUSTOMER GOOGLE SIGN-IN MODAL (ONLY AT CHECKOUT) */}
+      {/* CHECKOUT LOGIN MODAL: Dual Tabs (Sign In / Create Account) + Google on both */}
       {authModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl p-6 w-full max-w-sm space-y-4 text-center">
-            <div className="flex justify-between items-center">
-              <span className="font-bold text-sm">অর্ডার করতে সাইন ইন করুন</span>
-              <button type="button" onClick={() => setAuthModalOpen(false)}>
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-            <p className="text-xs text-[#57534E]">
-              আপনার কার্টের পণ্যগুলো সংরক্ষিত আছে। দ্রুত অর্ডার ও ট্র্যাকিংয়ের জন্য Google দিয়ে এগিয়ে যান।
-            </p>
-            {authErr && <div className="text-xs text-rose-600">{authErr}</div>}
+          <div className="bg-white rounded-3xl p-5 w-full max-w-sm space-y-2 relative">
             <button
               type="button"
-              disabled={authBusy}
-              onClick={handleCustomerLogin}
-              className="w-full h-11 rounded-xl bg-[#1C1917] text-white text-sm font-bold disabled:opacity-60"
+              onClick={() => setAuthModalOpen(false)}
+              className="absolute top-4 right-4 text-[#57534E]"
+              aria-label="Close"
             >
-              {authBusy ? "যাচাই হচ্ছে..." : "Continue with Google"}
+              <X className="w-4 h-4" />
             </button>
+            <CustomerAuthPanel
+              title="অর্ডার করতে লগইন করুন"
+              subtitle="আপনার কার্টের পণ্যগুলো সংরক্ষিত আছে।"
+              onSuccess={(c) => {
+                setCustomer(c);
+                setAuthModalOpen(false);
+                if (pendingCheckout) {
+                  setPendingCheckout(false);
+                  router.push("/checkout");
+                }
+              }}
+            />
           </div>
         </div>
       )}

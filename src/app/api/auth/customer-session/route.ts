@@ -13,8 +13,10 @@ export async function GET() {
   return NextResponse.json({
     customer: {
       uid: customer.uid,
-      email: customer.email,
       name: customer.name,
+      email: customer.email || null,
+      phone: customer.phone || null,
+      provider: customer.provider || "google",
       picture: customer.picture || null,
     },
   });
@@ -34,11 +36,16 @@ export async function POST(req: Request) {
     }
     const name = decoded.name || email.split("@")[0];
     const picture = (decoded as any).picture || undefined;
-    // STRICT SEPARATION: sets ns_customer_session ONLY, NEVER cmbd_session (admin)
-    const token = signCustomerSession({ uid: decoded.uid, email, name, picture });
+    const token = signCustomerSession({
+      uid: decoded.uid,
+      email,
+      name,
+      provider: "google",
+      picture,
+    });
     const res = NextResponse.json({
       ok: true,
-      customer: { uid: decoded.uid, email, name, picture: picture || null },
+      customer: { uid: decoded.uid, email, name, phone: null, provider: "google", picture: picture || null },
     });
     res.cookies.set(CUSTOMER_COOKIE_NAME, token, getCustomerCookieOptions());
     return res;

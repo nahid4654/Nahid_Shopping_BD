@@ -1,21 +1,35 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import "../glass-theme.css";
-import { signInAdminWithGoogleFirebase } from "@/lib/firebase-client";
+import {
+  completeFirebaseRedirectIfAny,
+  signInAdminWithGoogleFirebase,
+} from "@/lib/firebase-client";
 
 export default function AdminLoginPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
+  useEffect(() => {
+    completeFirebaseRedirectIfAny("admin")
+      .then((res) => {
+        if (res) window.location.href = "/admin";
+      })
+      .catch((err: any) => {
+        setError(err?.message || "লগইন সম্পন্ন হয়নি।");
+      });
+  }, []);
+
   async function handleGoogleLogin() {
     setError("");
     setLoading(true);
     try {
-      await signInAdminWithGoogleFirebase();
-      window.location.href = "/admin";
+      const res = await signInAdminWithGoogleFirebase();
+      if (res && !(res as any).redirecting) {
+        window.location.href = "/admin";
+      }
     } catch (err: any) {
       setError(err?.message || "লগইন সম্পন্ন হয়নি। আবার চেষ্টা করুন।");
-    } finally {
       setLoading(false);
     }
   }

@@ -6,11 +6,22 @@ export const CUSTOMER_SESSION_TTL_SECONDS = 7 * 24 * 60 * 60; // 7 days
 
 export type CustomerSessionPayload = {
   uid: string;
-  email: string;
   name: string;
+  email?: string;
+  phone?: string;
+  provider: "google" | "phone";
   picture?: string;
   exp: number;
 };
+
+export function normalizeBdPhone(raw: string): string | null {
+  const cleaned = String(raw || "").replace(/[\s\-()]/g, "");
+  if (/^01[3-9]\d{8}$/.test(cleaned)) return cleaned;
+  if (/^\+?8801[3-9]\d{8}$/.test(cleaned)) {
+    return cleaned.replace(/^\+?88/, "");
+  }
+  return null;
+}
 
 function getCustomerSecret(): string {
   const secret = process.env.CUSTOMER_SESSION_SECRET || process.env.NEXTAUTH_SECRET;
@@ -45,7 +56,7 @@ export function verifyCustomerSession(token: string | undefined): CustomerSessio
   try {
     const parsed = JSON.parse(Buffer.from(body, "base64url").toString("utf8")) as CustomerSessionPayload;
     if (!parsed.exp || parsed.exp < Math.floor(Date.now() / 1000)) return null;
-    if (!parsed.email) return null;
+    if (!parsed.email && !parsed.phone) return null;
     return parsed;
   } catch {
     return null;

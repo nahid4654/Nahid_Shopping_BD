@@ -1,43 +1,49 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { signInCustomerWithGoogleFirebase, signOutCustomer } from "@/lib/firebase-client";
+import { CustomerAuthPanel } from "@/components/CustomerAuthPanel";
+import { completeFirebaseRedirectIfAny, signOutCustomer } from "@/lib/firebase-client";
 
 export default function AccountPage() {
   const [customer, setCustomer] = useState<any>(null);
   const [loading, setLoading] = useState(true);
-  const [phone, setPhone] = useState("");
   const [orders, setOrders] = useState<any[]>([]);
   const [msg, setMsg] = useState("");
 
+  const loadOrders = async () => {
+    const res = await fetch("/api/customer/orders");
+    const data = await res.json().catch(() => ({}));
+    if (res.ok) {
+      setOrders(data.orders || []);
+      if (data.message) setMsg(data.message);
+      else if (!data.orders?.length) setMsg("এখনো কোনো অর্ডার নেই।");
+    }
+  };
+
   useEffect(() => {
-    fetch("/api/auth/customer-session")
-      .then((r) => r.json())
-      .then((d) => setCustomer(d.customer || null))
-      .finally(() => setLoading(false));
+    (async () => {
+      try {
+        const redirected = await completeFirebaseRedirectIfAny("customer");
+        if (redirected) {
+          setCustomer(redirected);
+          await loadOrders();
+          setLoading(false);
+          return;
+        }
+      } catch (e: any) {
+        setMsg(e?.message || "লগইন যাচাই হয়নি");
+      }
+      const res = await fetch("/api/auth/customer-session").catch(() => null);
+      if (res?.ok) {
+        const d = await res.json();
+        if (d.customer) {
+          setCustomer(d.customer);
+          await loadOrders();
+        }
+      }
+      setLoading(false);
+    })();
   }, []);
-
-  const fetchOrders = async (p: string) => {
-    setMsg("");
-    const res = await fetch(`/api/customer/orders?phone=${encodeURIComponent(p)}`);
-    const data = await res.json();
-    if (!res.ok) {
-      setMsg(data.error || "অর্ডার লোড হয়নি");
-      return;
-    }
-    setOrders(data.orders || []);
-    if (!data.orders?.length) setMsg("এই নম্বরে কোনো অর্ডার পাওয়া যায়নি।");
-  };
-
-  const handleLogin = async () => {
-    setMsg("");
-    try {
-      const c = await signInCustomerWithGoogleFirebase();
-      setCustomer(c);
-    } catch (e: any) {
-      setMsg(e?.message || "লগইন হয়নি");
-    }
-  };
 
   return (
     <main className="min-h-screen bg-[#FAF9F6] text-[#1C1917] pb-20">
@@ -51,30 +57,27 @@ export default function AccountPage() {
         <Link href="/" className="text-xs font-medium text-[#57534E]">← স্টোরে ফিরুন</Link>
       </header>
 
-      <div className="max-w-lg mx-auto p-4 space-y-4">
+      <div className="max-w-md mx-auto p-4 space-y-4">
         {loading ? (
           <div className="bg-white rounded-2xl p-6 text-center text-sm text-[#57534E]">যাচাই হচ্ছে...</div>
         ) : !customer ? (
-          <div className="bg-white border border-[#E7E5E4] rounded-2xl p-6 text-center space-y-4">
-            <h1 className="text-lg font-bold">আমার অ্যাকাউন্ট</h1>
-            <p className="text-xs text-[#57534E]">
-              অর্ডার হিস্ট্রি ও ডেলিভারি স্ট্যাটাস দেখতে Google দিয়ে সাইন ইন করুন।
-            </p>
-            {msg && <p className="text-xs text-rose-600">{msg}</p>}
-            <button
-              type="button"
-              onClick={handleLogin}
-              className="w-full h-11 rounded-xl bg-[#1C1917] text-white text-sm font-semibold"
-            >
-              Continue with Google
-            </button>
+          <div className="bg-white border border-[#E7E5E4] rounded-2xl p-5">
+            <CustomerAuthPanel
+              title="আমার অ্যাকাউন্ট"
+              subtitle="অর্ডার হিস্ট্রি ও ডেলিভারি স্ট্যাটাস দেখতে সাইন ইন করুন।"
+              onSuccess={async (c) => {
+                setCustomer(c);
+                setMsg("");
+                await loadOrders();
+              }}
+            />
           </div>
         ) : (
           <>
             <div className="bg-white border border-[#E7E5E4] rounded-2xl p-4 flex items-center justify-between">
               <div>
                 <div className="font-bold text-sm">{customer.name}</div>
-                <div className="text-xs text-[#57534E]">{customer.email}</div>
+                <div className="text-xs text-[#57534E]">{customer.phone || customer.email}</div>
               </div>
               <button
                 type="button"
@@ -90,21 +93,11 @@ export default function AccountPage() {
             </div>
 
             <div className="bg-white border border-[#E7E5E4] rounded-2xl p-4 space-y-3">
-              <h2 className="font-bold text-sm">My Orders (আমার অর্ডার)</h2>
-              <div className="flex gap-2">
-                <input
-                  value={phone}
-                  onChange={(e) => setPhone(e.target.value)}
-                  placeholder="অর্ডারে ব্যবহৃত ফোন নম্বর"
-                  className="flex-1 h-10 px-3 rounded-xl border border-[#E7E5E4] text-sm"
-                />
-                <button
-                  type="button"
-                  onClick={() => fetchOrders(phone)}
-                  className="px-4 h-10 rounded-xl bg-[#1C1917] text-white text-xs font-semibold"
-                >
-                  খুঁজুন
-                </button>
+              <div className="flex items-center justify-between">
+                <h2 className="font-bold text-sm">My Orders (আমার অর্ডার)</h2>
+                <Link href="/track" className="text-[11px] font-semibold text-[#9A5B25]">
+                  Track Order →
+                </Link>
               </div>
               {msg && <p className="text-xs text-[#57534E]">{msg}</p>}
               <div className="space-y-2.5">

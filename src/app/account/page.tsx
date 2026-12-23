@@ -19,32 +19,43 @@ export default function AccountPage() {
       else if (!data.orders?.length) setMsg("এখনো কোনো অর্ডার নেই।");
     }
   };
-
   useEffect(() => {
+    let done = false;
+    const timer = setTimeout(() => {
+      if (!done) setLoading(false);
+    }, 3000);
+
     (async () => {
       try {
         const redirected = await completeFirebaseRedirectIfAny("customer");
         if (redirected) {
           setCustomer(redirected);
           await loadOrders();
+          done = true;
+          clearTimeout(timer);
           setLoading(false);
           return;
         }
       } catch (e: any) {
         setMsg(e?.message || "লগইন যাচাই হয়নি");
       }
-      const res = await fetch("/api/auth/customer-session").catch(() => null);
-      if (res?.ok) {
-        const d = await res.json();
-        if (d.customer) {
-          setCustomer(d.customer);
-          await loadOrders();
+      try {
+        const res = await fetch("/api/auth/customer-session");
+        if (res.ok) {
+          const d = await res.json();
+          if (d.customer) {
+            setCustomer(d.customer);
+            await loadOrders();
+          }
         }
-      }
+      } catch {}
+      done = true;
+      clearTimeout(timer);
       setLoading(false);
     })();
-  }, []);
 
+    return () => clearTimeout(timer);
+  }, []);
   return (
     <main className="min-h-screen bg-[#FAF9F6] text-[#1C1917] pb-20">
       <header className="sticky top-0 z-30 bg-white border-b border-[#E7E5E4] px-4 py-3 flex items-center justify-between">

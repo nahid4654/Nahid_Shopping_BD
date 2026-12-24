@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getCurrentStaff } from "@/lib/auth";
 import { requireAdminApi } from "@/lib/security";
+import { deleteFromR2ByUrl } from "@/lib/r2-storage";
 
 function isSafeUrlOrPath(val: string): boolean {
   const s = val.trim();
@@ -43,12 +44,7 @@ const CreateBannerSchema = z.object({
   imageUrl: SafeUrlSchema,
   mobileImageUrl: OptionalSafeUrlSchema,
   targetType: TargetTypeSchema.default("All"),
-  targetValue: z
-    .string()
-    .trim()
-    .max(500)
-    .optional()
-    .nullable(),
+  targetValue: z.string().trim().max(500).optional().nullable(),
   sortOrder: z.number().int().min(1).max(999).default(1),
   active: z.boolean().default(true),
 }).superRefine((data, ctx) => {
@@ -158,6 +154,18 @@ export async function DELETE(req: Request) {
   const { searchParams } = new URL(req.url);
   const id = searchParams.get("id");
   if (!id) return NextResponse.json({ error: "Banner id প্রয়োজন" }, { status: 400 });
+
+  const existing = await prisma.banner.findUnique({
+    where: { id },
+    select: { imageUrl: true, mobileImageUrl: true },
+  });
   await prisma.banner.delete({ where: { id } });
+
+  if (existing) {
+    await Promise.all([
+      deleteFromR2ByUrl(existing.imageUrl),
+      deleteFromR2ByUrl(existing.mobileImageUrl),
+    ]);
+  }
   return NextResponse.json({ ok: true });
 }

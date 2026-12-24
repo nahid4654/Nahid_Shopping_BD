@@ -3,8 +3,10 @@ import {
   getAuth,
   GoogleAuthProvider,
   getRedirectResult,
+  onAuthStateChanged,
   signInWithRedirect,
   signOut,
+  type User,
 } from "firebase/auth";
 
 const firebaseConfig = {
@@ -36,6 +38,23 @@ async function exchangeToken(endpoint: string, idToken: string) {
   return data;
 }
 
+function waitForSignedInUser(timeoutMs = 3000): Promise<User | null> {
+  if (firebaseAuth.currentUser) return Promise.resolve(firebaseAuth.currentUser);
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => {
+      unsub();
+      resolve(null);
+    }, timeoutMs);
+    const unsub = onAuthStateChanged(firebaseAuth, (user) => {
+      if (user) {
+        clearTimeout(timer);
+        unsub();
+        resolve(user);
+      }
+    });
+  });
+}
+
 export async function signInAdminWithGoogleFirebase() {
   sessionStorage.setItem("ns_fb_redirect_role", "admin");
   await signInWithRedirect(firebaseAuth, googleProvider);
@@ -50,11 +69,21 @@ export async function signInCustomerWithGoogleFirebase() {
 
 export async function completeFirebaseRedirectIfAny(expectedRole: "admin" | "customer") {
   try {
+    const pendingRole = sessionStorage.getItem("ns_fb_redirect_role");
     const result = await getRedirectResult(firebaseAuth);
-    if (!result?.user) return null;
-    const savedRole = sessionStorage.getItem("ns_fb_redirect_role") || expectedRole;
+    let user: User | null = result?.user || null;
+
+    if (!user && pendingRole) {
+      user = await waitForSignedInUser(3500);
+    }
+    if (!user) {
+      if (pendingRole) sessionStorage.removeItem("ns_fb_redirect_role");
+      return null;
+    }
+
+    const savedRole = pendingRole || expectedRole;
     sessionStorage.removeItem("ns_fb_redirect_role");
-    const idToken = await result.user.getIdToken();
+    const idToken = await user.getIdToken(true);
     const endpoint =
       savedRole === "admin" ? "/api/auth/firebase-session" : "/api/auth/customer-session";
     const data = await exchangeToken(endpoint, idToken);

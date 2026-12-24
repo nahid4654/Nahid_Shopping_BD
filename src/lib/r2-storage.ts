@@ -1,19 +1,12 @@
-// Cloudflare R2 S3-compatible upload & auto-delete client (@aws-sdk/client-s3)
-import { S3Client, PutObjectCommand, DeleteObjectCommand } from "@aws-sdk/client-s3";
+// Storage client using Supabase Storage REST API (upload & auto-delete, zero extra packages)
+// Kept function names uploadToR2 / deleteFromR2ByUrl so existing API routes need no changes.
 
-function getR2Config() {
-  const endpoint = process.env.R2_ENDPOINT;
-  const bucket = process.env.R2_BUCKET;
-  const accessKeyId = process.env.R2_ACCESS_KEY_ID;
-  const secretAccessKey = process.env.R2_SECRET_ACCESS_KEY;
-  const publicBase = (process.env.R2_PUBLIC_URL || "").replace(/\/$/, "");
-  if (!endpoint || !bucket || !accessKeyId || !secretAccessKey) return null;
-  const client = new S3Client({
-    region: "auto",
-    endpoint,
-    credentials: { accessKeyId, secretAccessKey },
-  });
-  return { client, endpoint: endpoint.replace(/\/$/, ""), bucket, publicBase };
+function getSupabaseStorageConfig() {
+  const supabaseUrl = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || "").replace(/\/$/, "");
+  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || "";
+  const bucket = process.env.SUPABASE_STORAGE_BUCKET || "nahid-images";
+  if (!supabaseUrl || !serviceKey) return null;
+  return { supabaseUrl, serviceKey, bucket };
 }
 
 export async function uploadToR2(params: {
@@ -21,41 +14,56 @@ export async function uploadToR2(params: {
   body: Buffer;
   contentType: string;
 }) {
-  const cfg = getR2Config();
-  if (!cfg) return { skipped: true, key: params.key };
+  const cfg = getSupabaseStorageConfig();
+  if (!cfg) {
+    return { skipped: true, key: params.key };
+  }
 
-  await cfg.client.send(
-    new PutObjectCommand({
-      Bucket: cfg.bucket,
-      Key: params.key,
-      Body: params.body,
-      ContentType: params.contentType,
-    })
-  );
+  const uploadEndpoint = `${cfg.supabaseUrl}/storage/v1/object/${cfg.bucket}/${params.key}`;
+  const res = await fetch(uploadEndpoint, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${cfg.serviceKey}`,
+      apikey: cfg.serviceKey,
+      "Content-Type": params.contentType,
+      "x-upsert": "true",
+    },
+    body: new Uint8Array(params.body),
+  });
 
-  const url = cfg.publicBase
-    ? `${cfg.publicBase}/${params.key}`
-    : `${cfg.endpoint}/${cfg.bucket}/${params.key}`;
+  if (!res.ok) {
+    const errText = await res.text().catch(() => "");
+    throw new Error(`Storage upload failed (${res.status}): ${errText}`);
+  }
 
-  return { url, key: params.key, contentType: params.contentType };
+  return {
+    url: `${cfg.supabaseUrl}/storage/v1/object/public/${cfg.bucket}/${params.key}`,
+    key: params.key,
+    contentType: params.contentType,
+  };
 }
 
 export async function deleteFromR2ByUrl(rawUrl?: string | null) {
   if (!rawUrl || !rawUrl.startsWith("https://")) return;
-  const cfg = getR2Config();
+  const cfg = getSupabaseStorageConfig();
   if (!cfg) return;
 
-  let key: string | null = null;
-  if (cfg.publicBase && rawUrl.startsWith(`${cfg.publicBase}/`)) {
-    key = rawUrl.slice(cfg.publicBase.length + 1);
-  } else {
-    const prefix = `${cfg.endpoint}/${cfg.bucket}/`;
-    if (rawUrl.startsWith(prefix)) key = rawUrl.slice(prefix.length);
-  }
+  const publicPrefix = `${cfg.supabaseUrl}/storage/v1/object/public/${cfg.bucket}/`;
+  if (!rawUrl.startsWith(publicPrefix)) return;
+
+  const key = rawUrl.slice(publicPrefix.length);
   if (!key) return;
 
   try {
-    await cfg.client.send(new DeleteObjectCommand({ Bucket: cfg.bucket, Key: key }));
+    await fetch(`${cfg.supabaseUrl}/storage/v1/object/${cfg.bucket}`, {
+      method: "DELETE",
+      headers: {
+        Authorization: `Bearer ${cfg.serviceKey}`,
+        apikey: cfg.serviceKey,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ prefixes: [key] }),
+    });
   } catch {
     // স্টোরেজ ডিলিট ব্যর্থ হলেও ডাটাবেস ডিলিট আটকাবে না
   }

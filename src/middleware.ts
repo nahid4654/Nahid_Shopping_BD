@@ -4,10 +4,10 @@ import type { NextRequest } from 'next/server';
 const CUSTOM_ADMIN_PATH = process.env.ADMIN_BASE_PATH || '/admin';
 const IS_PROD = process.env.NODE_ENV === 'production';
 
-function buildCspHeader(nonce: string): string {
+function buildCspHeader(): string {
   const scriptSrc = IS_PROD
-    ? `script-src 'self' 'nonce-${nonce}' 'strict-dynamic' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com`
-    : `script-src 'self' 'nonce-${nonce}' 'unsafe-eval' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com`;
+    ? "script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com"
+    : "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com https://connect.facebook.net https://apis.google.com https://*.firebaseapp.com";
 
   return [
     "default-src 'self'",
@@ -45,14 +45,8 @@ export function middleware(req: NextRequest) {
     }
   }
 
-  const nonce = btoa(crypto.randomUUID());
-  const cspHeader = buildCspHeader(nonce);
-
-  const requestHeaders = new Headers(req.headers);
-  requestHeaders.set('x-nonce', nonce);
-  requestHeaders.set('Content-Security-Policy', cspHeader);
-
-  const res = NextResponse.next({ request: { headers: requestHeaders } });
+  const cspHeader = buildCspHeader();
+  const res = NextResponse.next();
   res.headers.set('Content-Security-Policy', cspHeader);
   return res;
 }

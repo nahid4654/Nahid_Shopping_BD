@@ -3,10 +3,8 @@ import { useEffect, useState } from "react";
 import { NahidApi } from "@/lib/api-client";
 import { HeroBannerManager } from "@/components/HeroBannerManager";
 
-export default function AdminApp() {
-  const [user, setUser] = useState<any>(null);
-  const [email, setEmail] = useState("admin@nahidshoppingbd.com");
-  const [password, setPassword] = useState("");
+export default function AdminApp({ initialUser = null }: { initialUser?: any }) {
+  const [user, setUser] = useState<any>(initialUser);
   const [tab, setTab] = useState<"orders" | "products" | "banners" | "pl" | "expenses" | "reviews">("orders");
   const [orders, setOrders] = useState<any[]>([]);
   const [products, setProducts] = useState<any[]>([]);
@@ -19,7 +17,8 @@ export default function AdminApp() {
   const [msg, setMsg] = useState("");
 
   const loadTab = async (t: typeof tab) => {
-    setTab(t); setMsg("");
+    setTab(t);
+    setMsg("");
     try {
       if (t === "orders") setOrders((await NahidApi.getOrders()).orders);
       if (t === "products") {
@@ -39,13 +38,12 @@ export default function AdminApp() {
     if (user) loadTab("orders");
   }, [user]);
 
-  const handleLogin = async () => {
-    setMsg("");
+  const handleLogout = async () => {
     try {
-      const res = await NahidApi.login(email, password);
-      setUser(res.user);
-    } catch (e: any) {
-      setMsg(e.message);
+      await NahidApi.logout();
+    } finally {
+      setUser(null);
+      window.location.href = "/admin/login";
     }
   };
 
@@ -92,65 +90,76 @@ export default function AdminApp() {
     return matchCat && matchQ;
   });
 
-  if (!user) {
-    return (
-      <main style={{ maxWidth: 400, margin: "60px auto", padding: 24, background: "#fff", border: "1px solid #E2E0DA", borderRadius: 16 }}>
-        <h1 style={{ fontSize: 20, fontWeight: 700, marginBottom: 12 }}>Nahid Shopping Bd Admin</h1>
-        <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email" style={{ width: "100%", padding: 10, border: "1px solid #E2E0DA", borderRadius: 8, marginBottom: 8 }} />
-        <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Password" style={{ width: "100%", padding: 10, border: "1px solid #E2E0DA", borderRadius: 8, marginBottom: 12 }} />
-        {msg && <p style={{ color: "#BE123C", fontSize: 12, marginBottom: 8 }}>{msg}</p>}
-        <button onClick={handleLogin} style={{ width: "100%", padding: 10, background: "#1D4ED8", color: "#fff", border: 0, borderRadius: 8, fontWeight: 700 }}>Login</button>
-      </main>
-    );
-  }
+  if (!user) return null;
+
+  const isAdmin = user.role === "Administrator" || user.role === "Admin";
+  const tabs: Array<typeof tab> = ["orders", "products", ...(isAdmin ? (["banners"] as const) : []), "pl", "expenses", "reviews"];
 
   return (
-    <main style={{ maxWidth: 1120, margin: "0 auto", padding: 16 }}>
-      <header style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
+    <main style={{ maxWidth: 1120, margin: "0 auto", color: "#111827" }}>
+      <header style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 14 }}>
         <div>
-          <h1 style={{ fontSize: 20, fontWeight: 700 }}>Admin Panel ({user.role})</h1>
-          <p style={{ fontSize: 12, color: "#666" }}>{user.email}</p>
+          <h1 style={{ fontSize: 18, fontWeight: 700, color: "#FFFFFF" }}>Admin Panel ({user.role})</h1>
+          <p style={{ fontSize: 12, color: "#CBD5E1" }}>{user.email}</p>
         </div>
-        <button onClick={async () => { await NahidApi.logout(); setUser(null); }} style={{ padding: "8px 12px", border: "1px solid #E2E0DA", borderRadius: 8, background: "#fff" }}>Logout</button>
+        <button onClick={handleLogout} style={{ padding: "8px 14px", border: "1px solid #E2E0DA", borderRadius: 8, background: "#fff", color: "#111827", fontWeight: 600 }}>
+          Logout
+        </button>
       </header>
 
-      <nav style={{ display: "flex", gap: 8, marginBottom: 16, flexWrap: "wrap" }}>
-        {(["orders", "products", ...(user.role === "Administrator" || user.role === "Admin" ? (["banners"] as const) : []), "pl", "expenses", "reviews"] as const).map((t) => (
-          <button key={t} onClick={() => loadTab(t)} style={{ padding: "8px 14px", borderRadius: 8, border: 0, background: tab === t ? "#1D4ED8" : "#fff", color: tab === t ? "#fff" : "#111", fontWeight: 600 }}>
+      <nav style={{ display: "flex", gap: 8, marginBottom: 14, flexWrap: "wrap" }}>
+        {tabs.map((t) => (
+          <button
+            key={t}
+            onClick={() => loadTab(t)}
+            style={{
+              padding: "9px 14px",
+              borderRadius: 8,
+              border: 0,
+              background: tab === t ? "#10B981" : "#FFFFFF",
+              color: tab === t ? "#FFFFFF" : "#111827",
+              fontWeight: 700,
+              fontSize: 13,
+            }}
+          >
             {t === "orders" ? "অর্ডার" : t === "products" ? "পণ্য" : t === "banners" ? "Hero Banners" : t === "pl" ? "Profit & Loss" : t === "expenses" ? "খরচ" : "রিভিউ"}
           </button>
         ))}
       </nav>
 
-      {msg && <div style={{ padding: 10, background: "#FEF3C7", borderRadius: 8, marginBottom: 12, fontSize: 12 }}>{msg}</div>}
+      {msg && <div style={{ padding: 10, background: "#FEF3C7", color: "#92400E", borderRadius: 8, marginBottom: 12, fontSize: 12 }}>{msg}</div>}
 
       {tab === "orders" && (
-        <div style={{ background: "#fff", border: "1px solid #E2E0DA", borderRadius: 12, padding: 12, overflowX: "auto" }}>
-          <table style={{ width: "100%", fontSize: 12, borderCollapse: "collapse" }}>
-            <thead><tr style={{ textAlign: "left", borderBottom: "1px solid #E2E0DA" }}><th>Order</th><th>Customer</th><th>Phone</th><th>Total</th><th>Status</th><th>Steadfast</th></tr></thead>
-            <tbody>
-              {orders.map((o) => (
-                <tr key={o.id} style={{ borderBottom: "1px solid #F1EFEA" }}>
-                  <td style={{ padding: 8, fontFamily: "monospace" }}>{o.orderNo}</td>
-                  <td>{o.customerName}</td>
-                  <td style={{ fontFamily: "monospace" }}>{o.phone}</td>
-                  <td style={{ fontFamily: "monospace", fontWeight: 700 }}>৳{o.total}</td>
-                  <td>{o.status}</td>
-                  <td>
-                    <button onClick={async () => { await NahidApi.bookSteadfast(o.id); loadTab("orders"); }} style={{ padding: "4px 8px", background: "#166534", color: "#fff", border: 0, borderRadius: 6, fontSize: 11 }}>Book</button>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div style={{ background: "#fff", color: "#111827", border: "1px solid #E2E0DA", borderRadius: 12, padding: 12, overflowX: "auto" }}>
+          {orders.length === 0 ? (
+            <p style={{ fontSize: 13, color: "#64748B", padding: 8 }}>এখনো কোনো অর্ডার নেই।</p>
+          ) : (
+            <table style={{ width: "100%", fontSize: 12, borderCollapse: "collapse" }}>
+              <thead><tr style={{ textAlign: "left", borderBottom: "1px solid #E2E0DA" }}><th>Order</th><th>Customer</th><th>Phone</th><th>Total</th><th>Status</th><th>Steadfast</th></tr></thead>
+              <tbody>
+                {orders.map((o) => (
+                  <tr key={o.id} style={{ borderBottom: "1px solid #F1EFEA" }}>
+                    <td style={{ padding: 8, fontFamily: "monospace" }}>{o.orderNo}</td>
+                    <td>{o.customerName}</td>
+                    <td style={{ fontFamily: "monospace" }}>{o.phone}</td>
+                    <td style={{ fontFamily: "monospace", fontWeight: 700 }}>৳{o.total}</td>
+                    <td>{o.status}</td>
+                    <td>
+                      <button onClick={async () => { await NahidApi.bookSteadfast(o.id); loadTab("orders"); }} style={{ padding: "4px 8px", background: "#166534", color: "#fff", border: 0, borderRadius: 6, fontSize: 11 }}>Book</button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
         </div>
       )}
 
       {tab === "products" && (
-        <div style={{ background: "#fff", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
+        <div style={{ background: "#fff", color: "#111827", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center", marginBottom: 12 }}>
-            <input value={prodSearch} onChange={(e) => setProdSearch(e.target.value)} placeholder="পণ্য বা SKU খুঁজুন..." style={{ padding: "7px 10px", border: "1px solid #E2E0DA", borderRadius: 8, fontSize: 12, minWidth: 200 }} />
-            <select value={prodCat} onChange={(e) => setProdCat(e.target.value)} style={{ padding: "7px 10px", border: "1px solid #E2E0DA", borderRadius: 8, fontSize: 12 }}>
+            <input value={prodSearch} onChange={(e) => setProdSearch(e.target.value)} placeholder="পণ্য বা SKU খুঁজুন..." style={{ padding: "7px 10px", border: "1px solid #E2E0DA", borderRadius: 8, fontSize: 12, minWidth: 180, color: "#111827" }} />
+            <select value={prodCat} onChange={(e) => setProdCat(e.target.value)} style={{ padding: "7px 10px", border: "1px solid #E2E0DA", borderRadius: 8, fontSize: 12, color: "#111827" }}>
               <option value="all">সব ক্যাটাগরি ({products.length})</option>
               <option value="baby-care">Baby Care</option>
               <option value="baby-gear">Baby Gear</option>
@@ -195,9 +204,7 @@ export default function AdminApp() {
                       <input
                         type="checkbox"
                         checked={selectedIds.includes(p.id)}
-                        onChange={(e) =>
-                          setSelectedIds((prev) => (e.target.checked ? [...prev, p.id] : prev.filter((x) => x !== p.id)))
-                        }
+                        onChange={(e) => setSelectedIds((prev) => (e.target.checked ? [...prev, p.id] : prev.filter((x) => x !== p.id)))}
                       />
                     </td>
                     <td style={{ fontFamily: "monospace" }}>{p.sku}</td>
@@ -218,14 +225,16 @@ export default function AdminApp() {
         </div>
       )}
 
-      {tab === "banners" && (user.role === "Administrator" || user.role === "Admin") && (
-        <HeroBannerManager products={products} />
+      {tab === "banners" && isAdmin && (
+        <div style={{ background: "#fff", color: "#111827", borderRadius: 12, padding: 12 }}>
+          <HeroBannerManager products={products} />
+        </div>
       )}
 
       {tab === "pl" && pl && (
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 10 }}>
           {Object.entries(pl.waterfall).map(([k, v]: any) => (
-            <div key={k} style={{ background: "#fff", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
+            <div key={k} style={{ background: "#fff", color: "#111827", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
               <div style={{ fontSize: 11, color: "#666" }}>{k}</div>
               <div style={{ fontSize: 20, fontWeight: 700, fontFamily: "monospace" }}>৳{v}</div>
             </div>
@@ -234,24 +243,32 @@ export default function AdminApp() {
       )}
 
       {tab === "expenses" && (
-        <div style={{ background: "#fff", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
-          {expenses.map((ex) => (
-            <div key={ex.id} style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid #F1EFEA", fontSize: 13 }}>
-              <span>{ex.category} — {ex.note}</span>
-              <strong>৳{ex.amount}</strong>
-            </div>
-          ))}
+        <div style={{ background: "#fff", color: "#111827", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
+          {expenses.length === 0 ? (
+            <p style={{ fontSize: 13, color: "#64748B" }}>কোনো খরচ এন্ট্রি নেই।</p>
+          ) : (
+            expenses.map((ex) => (
+              <div key={ex.id} style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid #F1EFEA", fontSize: 13 }}>
+                <span>{ex.category} — {ex.note}</span>
+                <strong>৳{ex.amount}</strong>
+              </div>
+            ))
+          )}
         </div>
       )}
 
       {tab === "reviews" && (
-        <div style={{ background: "#fff", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
-          {reviews.map((r) => (
-            <div key={r.id} style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid #F1EFEA", fontSize: 13 }}>
-              <span>{r.authorName} ({r.rating}★): {r.comment}</span>
-              <span style={{ fontSize: 11, color: "#1D4ED8" }}>{r.status}</span>
-            </div>
-          ))}
+        <div style={{ background: "#fff", color: "#111827", border: "1px solid #E2E0DA", borderRadius: 12, padding: 14 }}>
+          {reviews.length === 0 ? (
+            <p style={{ fontSize: 13, color: "#64748B" }}>কোনো রিভিউ নেই।</p>
+          ) : (
+            reviews.map((r) => (
+              <div key={r.id} style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid #F1EFEA", fontSize: 13 }}>
+                <span>{r.authorName} ({r.rating}★): {r.comment}</span>
+                <span style={{ fontSize: 11, color: "#1D4ED8" }}>{r.status}</span>
+              </div>
+            ))
+          )}
         </div>
       )}
     </main>

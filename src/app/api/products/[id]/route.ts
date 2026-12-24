@@ -2,6 +2,7 @@ import { prisma } from "@/lib/prisma";
 import { NextResponse } from "next/server";
 import { getCurrentStaff } from "@/lib/auth";
 import { requireAdminApi } from "@/lib/security";
+import { deleteFromR2ByUrl } from "@/lib/r2-storage";
 
 export async function GET(_: Request, context: { params: Promise<{ id: string }> }) {
   const { id } = await context.params;
@@ -50,6 +51,18 @@ export async function DELETE(_: Request, context: { params: Promise<{ id: string
   if (!auth.ok) return NextResponse.json({ error: auth.error }, { status: auth.status });
 
   const { id } = await context.params;
+  const existing = await prisma.product.findUnique({
+    where: { id },
+    select: { images: true, variants: { select: { imageUrl: true } } },
+  });
   await prisma.product.delete({ where: { id } });
+
+  if (existing) {
+    const urls = [
+      ...(existing.images || []),
+      ...existing.variants.map((v) => v.imageUrl).filter(Boolean),
+    ];
+    await Promise.all(urls.map((u) => deleteFromR2ByUrl(u)));
+  }
   return NextResponse.json({ ok: true, deletedId: id });
 }

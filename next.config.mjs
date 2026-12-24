@@ -2,9 +2,15 @@
 const nextConfig = {
   poweredByHeader: false,
   images: { unoptimized: true },
+  async rewrites() {
+    return [
+      {
+        source: '/__/auth/:path*',
+        destination: 'https://nahid-shopping-bd.firebaseapp.com/__/auth/:path*',
+      },
+    ];
+  },
   async headers() {
-    // Dynamic nonce-based Content-Security-Policy (without 'unsafe-inline'/'unsafe-eval' in prod)
-    // is generated per request in src/middleware.ts.
     return [
       {
         source: '/(.*)',

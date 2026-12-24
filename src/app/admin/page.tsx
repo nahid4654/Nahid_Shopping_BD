@@ -15,12 +15,7 @@ export default async function AdminPage() {
 
   return (
     <AdminThemeProvider>
-      <div className="p-4 sm:p-6 space-y-6 max-w-7xl mx-auto">
-        <div className="ns-solid-surface rounded-2xl p-4 sm:p-5">
-          <AdminApp initialUser={staff} />
-        </div>
-        <PulseDashboard />
-      </div>
+      <AdminApp initialUser={staff} dashboardSlot={<PulseDashboard />} />
     </AdminThemeProvider>
   );
 }

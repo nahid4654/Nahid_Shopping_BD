@@ -23,6 +23,7 @@ import {
 import { HeroAutoSlider, type HeroBanner } from "@/components/HeroAutoSlider";
 import { completeFirebaseRedirectIfAny, signInCustomerWithGoogleFirebase } from "@/lib/firebase-client";
 import { CustomerAuthPanel } from "@/components/CustomerAuthPanel";
+import { SpringBottomNav } from "./SpringBottomNav";
 import { flyToCart } from "@/lib/fly-to-cart";
 
 const TOP_CATEGORIES = [
@@ -699,45 +700,13 @@ export default function StorefrontApp({
           </div>
         </footer>
       </main>
-
       {/* MOBILE BOTTOM NAVIGATION */}
-      <nav className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-[#E7E5E4] grid grid-cols-5 h-16">
-        <Link href="/" className="flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium">
-          <Home className="w-4 h-4" />
-          <span>Home</span>
-        </Link>
-        <button
-          type="button"
-          onClick={() => categoriesRef.current?.scrollIntoView({ behavior: "smooth" })}
-          className="flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium"
-        >
-          <LayoutGrid className="w-4 h-4" />
-          <span>Categories</span>
-        </button>
-        <Link href="/track" className="flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium">
-          <Package className="w-4 h-4" />
-          <span>Track</span>
-        </Link>
-        <button
-          type="button"
-          onClick={() => setDrawerOpen(true)}
-          className="relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium"
-        >
-          <ShoppingCart className="w-4 h-4" />
-          {cartCount > 0 && (
-            <span className="absolute top-2 right-5 min-w-[16px] h-4 px-1 rounded-full bg-[#E11D48] text-white text-[9px] font-bold flex items-center justify-center price">
-              {cartCount}
-            </span>
-          )}
-          <span>Cart</span>
-        </button>
-        <Link href="/account" className="flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium">
-          <User className="w-4 h-4" />
-          <span>Account</span>
-        </Link>
-      </nav>
-
-      {/* PRODUCT DETAIL / QUICK-VIEW DRAWER */}
+      <SpringBottomNav
+        cartCount={cartCount}
+        onCategoriesClick={() => categoriesRef.current?.scrollIntoView({ behavior: "smooth" })}
+        onCartClick={() => setDrawerOpen(true)}
+      />
+         {/* PRODUCT DETAIL / QUICK-VIEW DRAWER */}
       {detailProd && (
         <div className="fixed inset-0 z-50 bg-black/55 flex items-end sm:items-center justify-center">
           <div className="bg-white w-full sm:max-w-lg max-h-[92vh] rounded-t-3xl sm:rounded-3xl overflow-y-auto flex flex-col">

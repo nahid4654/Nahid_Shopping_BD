@@ -1,11 +1,11 @@
 import { prisma } from "@/lib/prisma";
-import { getCurrentStaff } from "@/lib/auth";
 import StorefrontApp from "@/components/StorefrontApp";
+import { AdminQuickLink } from "@/components/AdminQuickLink";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 
 export default async function HomePage() {
-  const [rawProducts, banners, reviews, staff] = await Promise.all([
+  const [rawProducts, banners, reviews] = await Promise.all([
     prisma.product.findMany({
       where: { visible: true },
       select: {
@@ -44,20 +44,17 @@ export default async function HomePage() {
         take: 12,
       })
       .catch(() => []),
-    getCurrentStaff(),
   ]);
 
-  // STRICT ADMIN VISIBILITY: only active whitelisted staff get isStaff = true
-  const isStaff = Boolean(
-    staff && ["Administrator", "Admin", "Moderator"].includes(staff.role)
-  );
-
   return (
-    <StorefrontApp
-      initialProducts={rawProducts}
-      initialBanners={banners}
-      initialReviews={reviews}
-      isStaff={isStaff}
-    />
+    <>
+      <StorefrontApp
+        initialProducts={rawProducts}
+        initialBanners={banners}
+        initialReviews={reviews}
+        isStaff={false}
+      />
+      <AdminQuickLink />
+    </>
   );
 }

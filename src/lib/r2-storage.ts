@@ -1,12 +1,21 @@
 // Storage client using Supabase Storage REST API (upload & auto-delete, zero extra packages)
-// Kept function names uploadToR2 / deleteFromR2ByUrl so existing API routes need no changes.
+// Supports both new sb_secret_... keys (apikey header only) and legacy eyJ... JWT service_role keys.
 
 function getSupabaseStorageConfig() {
   const supabaseUrl = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || "").replace(/\/$/, "");
-  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || "";
-  const bucket = process.env.SUPABASE_STORAGE_BUCKET || "nahid-images";
+  const serviceKey = (process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SECRET_KEY || "").trim();
+  const bucket = (process.env.SUPABASE_STORAGE_BUCKET || "nahid-images").trim();
   if (!supabaseUrl || !serviceKey) return null;
   return { supabaseUrl, serviceKey, bucket };
+}
+
+function buildAuthHeaders(serviceKey: string): Record<string, string> {
+  const headers: Record<string, string> = { apikey: serviceKey };
+  // New sb_secret_... keys are NOT JWTs and must NOT be sent in Authorization: Bearer.
+  if (serviceKey.startsWith("eyJ")) {
+    headers.Authorization = `Bearer ${serviceKey}`;
+  }
+  return headers;
 }
 
 export async function uploadToR2(params: {
@@ -23,8 +32,7 @@ export async function uploadToR2(params: {
   const res = await fetch(uploadEndpoint, {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${cfg.serviceKey}`,
-      apikey: cfg.serviceKey,
+      ...buildAuthHeaders(cfg.serviceKey),
       "Content-Type": params.contentType,
       "x-upsert": "true",
     },
@@ -58,8 +66,7 @@ export async function deleteFromR2ByUrl(rawUrl?: string | null) {
     await fetch(`${cfg.supabaseUrl}/storage/v1/object/${cfg.bucket}`, {
       method: "DELETE",
       headers: {
-        Authorization: `Bearer ${cfg.serviceKey}`,
-        apikey: cfg.serviceKey,
+        ...buildAuthHeaders(cfg.serviceKey),
         "Content-Type": "application/json",
       },
       body: JSON.stringify({ prefixes: [key] }),
